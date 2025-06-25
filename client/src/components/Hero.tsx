@@ -68,7 +68,7 @@ export default function Hero() {
           <div className="relative z-10">
             <div className="bg-white/10 backdrop-blur-md rounded-2xl shadow-xl p-6 border border-white/20">
               <h3 className="font-heading font-bold text-2xl mb-4">
-                Wir bieten Dir:
+                Ich biete Dir:
               </h3>
               <ul className="space-y-3">
                 <li className="flex items-center">
@@ -95,6 +95,9 @@ export default function Hero() {
 
                     Von der E-Mail bis zum Kundenservice – alles ist möglich
                   </span>
+                </li>
+                <li className="flex items-center">
+                  <div className="w-3 
                 </li>
               </ul>
               <div className="mt-6 pt-4 border-t border-white/20">
