@@ -126,7 +126,7 @@ export default function Header({
                 onClick={() => handleNavClick("about")}
                 className="font-heading font-medium py-2 hover:text-primary transition-all text-left"
               >
-                Über uns
+                Über mich
               </button>
               <button
                 onClick={() => handleNavClick("contact")}

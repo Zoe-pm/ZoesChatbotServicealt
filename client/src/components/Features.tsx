@@ -4,7 +4,7 @@ export default function Features() {
   const features = [
     {
       title: "Verstehe deine Kunden besser",
-      description: "KI-Chatbots, die wirklich helfen – mit Persönlichkeit und direktem Zugriff auf dein Wissen."
+      description: "KI-Chatbots, die Kunden wirklich helfen – mit Persönlichkeit und direktem Zugriff auf dein Wissen."
     },
     {
       title: "Entlaste dein Team",
