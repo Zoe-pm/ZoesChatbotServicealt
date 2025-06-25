@@ -18,7 +18,7 @@ export default function Hero() {
               <p className="text-lg md:text-xl opacity-90 mb-8">
               Hey du! Schön, dass du da bist. 
                   
-              Zoe´s KI-Toolbox – Beratung für clevere KI-Lösungen mit Persönlichkeit. Ich baue maßgeschneiderte Chatbots und Auomationen, die dein Team entlasten, deine Kunden begeistern und dir Zeit sparen – ganz ohne Hokuspokus.
+              Zoe's KI-Toolbox – Beratung für clevere KI-Lösungen mit Persönlichkeit. Ich baue maßgeschneiderte Chatbots und Automationen, die dein Team entlasten, deine Kunden begeistern und dir Zeit sparen – ganz ohne Hokuspokus.
 
 
               

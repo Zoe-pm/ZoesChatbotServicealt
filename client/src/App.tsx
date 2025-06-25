@@ -36,7 +36,7 @@ const App = () => {
       ],
       i18n: {
         de: {
-          title: "Zoë´s Chatbot",
+          title: "Zoë's Chatbot",
           subtitle: "24/7 für Dich am Start",
           footer: 'Schön dass du da bist!',
           getStarted: 'Frag mich was!',
