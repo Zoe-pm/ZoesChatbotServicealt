@@ -74,7 +74,7 @@ export default function Hero() {
                 <li className="flex items-center">
                   <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
                   <span>
-                    1. Schulungen & Workshops
+                    Schulungen & Workshops
                     Wie spare ich mit KI konkret Zeit und Nerven?
 
                     Hands-on-Trainings für Alltag, Prozesse & Kommunikation
@@ -97,10 +97,7 @@ export default function Hero() {
                   </span>
                 </li>
                 <li className="flex items-center">
-                  <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
-                  <span>
-                    Persönliche Beratung: Wir hören zu, verstehen deine Bedürfnisse und entwickeln gemeinsam die perfekte Lösung für dich
-                  </span>
+                  <div className="w-3 
                 </li>
               </ul>
               <div className="mt-6 pt-4 border-t border-white/20">
