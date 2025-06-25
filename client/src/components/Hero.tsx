@@ -86,26 +86,23 @@ export default function Hero() {
                   <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
                   <span>Flexible KI‑Modelle: Du willst ChatGPT nutzen? Oder lieber ein eigenes, internes KI-Modell?
 
-                  Wir beraten unabhängig und finden die Lösung, die zu dir, deinem Team und deinen Daten passt </span>
+                  Ich berate unabhängig und wir finden die Lösung, die zu dir, deinem Team und deinen Daten passt </span>
                 </li>
                 <li className="flex items-center">
                   <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
                   <span>
-                    Automatisierte intelligente Workflows: Wir identifizieren wiederkehrende Aufgaben und bauen smarte Automatisierungen – damit du dich auf das Wesentliche konzentrieren kannst
+                    Automatisierte intelligente Workflows: Wir identifizieren wiederkehrende Aufgaben und ich baue dir smarte Automatisierungen – damit du dich auf das Wesentliche konzentrieren kannst
 
                     Von der E-Mail bis zum Kundenservice – alles ist möglich
                   </span>
                 </li>
                 <li className="flex items-center">
-                  <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
-                  <span>
-                    Personalisierte KI-Lösungen für dein Unternehmen
-                  </span>
+                  <div className="w-3 
                 </li>
               </ul>
               <div className="mt-6 pt-4 border-t border-white/20">
                 <p className="font-medium">
-                  Sag uns, was du brauchst – wir bauen's leicht & schön
+                  Sag mir, was du brauchst – wir bauen's leicht & schön
                 </p>
               </div>
             </div>
