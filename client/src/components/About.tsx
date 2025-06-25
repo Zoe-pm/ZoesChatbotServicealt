@@ -58,7 +58,7 @@ export default function About() {
                   />
                 </div>
                 <div className="text-center">
-                  <div className="text-4xl mb-4">🌸</div>
+                  <div className="text-4xl mb-4"></div>
                   <h3 className="font-heading font-bold text-2xl mb-4 text-gray-700">
                     Für wen ist das was?
                   </h3>
@@ -66,14 +66,14 @@ export default function About() {
                     <li className="flex items-start">
                       <span className="text-pink-500 mr-2">•</span>
                       <span className="text-gray-700">
-                        Selbstständige & Coaches, die mehr Zeit für ihre
+                        Selbstständige, die mehr Zeit für ihre
                         Kund:innen wollen
                       </span>
                     </li>
                     <li className="flex items-start">
                       <span className="text-pink-500 mr-2">•</span>
                       <span className="text-gray-700">
-                        KMU, die interne Abläufe automatisieren oder automatisch
+                       Kleine Unternehmen, die interne Abläufe automatisieren oder automatisch
                         Leads generieren wollen
                       </span>
                     </li>
@@ -81,11 +81,11 @@ export default function About() {
                       <span className="text-pink-500 mr-2">•</span>
                       <span className="text-gray-700">
                         Kreative, Dienstleisterinnen & alle, die smart wachsen
-                        wollen – mit einem charmanten Chatbot oder workflows an ihrer Seite
+                        wollen – mit einem charmanten Chatbot oder intelligenten workflows an ihrer Seite
                       </span>
                     </li>
                   </ul>
-                  <div className="mt-6 text-xl">✨</div>
+                  <div className="mt-6 text-xl"></div>
                 </div>
               </div>
               {/* Decorative elements */}
@@ -99,11 +99,11 @@ export default function About() {
               KI mit Herz & Hirn
             </h2>
             <div className="text-lg text-primary font-medium mb-6">
-              Hey du! Schön, dass du da bist. ✨
+              Hey du! Schön, dass du da bist. 
             </div>
             <p className="text-gray-600 mb-4">
               Zoe´s KI-Toolbox – Beratung für clevere KI-Lösungen mit
-              Persönlichkeit. Ich baue maßgeschneiderte Chatbots, die dein Team
+              Persönlichkeit. Ich baue maßgeschneiderte Chatbots & Automationen, die dein Team
               entlasten, deine Kunden begeistern und dir Zeit sparen – ganz ohne
               Hokuspokus.
             </p>
@@ -115,7 +115,7 @@ export default function About() {
             </p>
 
             <h3 className="font-heading font-bold text-xl text-gray-800 mb-4">
-              Was macht meine Chatbots besonders? 💬💕
+              Was macht meine Chatbots besonders? 
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
               {benefits.map((benefit, index) => (
@@ -157,8 +157,8 @@ export default function About() {
               </button>
               <p className="mt-4 text-sm text-gray-500">
                 <span className="font-medium">
-                  🌟 KI kann klug & freundlich sein – lass uns das gemeinsam
-                  zeigen 🌟
+                   KI kann klug & freundlich sein – lass uns das gemeinsam
+                  zeigen 
                 </span>
               </p>
             </div>

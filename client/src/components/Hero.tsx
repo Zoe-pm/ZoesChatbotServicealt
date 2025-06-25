@@ -18,7 +18,7 @@ export default function Hero() {
               <p className="text-lg md:text-xl opacity-90 mb-8">
               Hey du! Schön, dass du da bist. 
                   
-              Zoe's KI-Toolbox – Beratung für clevere KI-Lösungen mit Persönlichkeit. Ich baue maßgeschneiderte Chatbots und Automationen, die dein Team entlasten, deine Kunden begeistern und dir Zeit sparen – ganz ohne Hokuspokus.
+              Zoe´s KI-Toolbox – Beratung für clevere KI-Lösungen mit Persönlichkeit. Ich baue maßgeschneiderte Chatbots und Auomationen, die dein Team entlasten, deine Kunden begeistern und dir Zeit sparen – ganz ohne Hokuspokus.
 
 
               
@@ -74,27 +74,30 @@ export default function Hero() {
                 <li className="flex items-center">
                   <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
                   <span>
-                    Schulungen & Workshops: wie spare ich Zeit mit KI in meinem Business
+                    1. Schulungen & Workshops
+                    Wie spare ich mit KI konkret Zeit und Nerven?
+
+                    Hands-on-Trainings für Alltag, Prozesse & Kommunikation
+
+                    Immer auf Augenhöhe und mit Spaß an der Umsetzung
                   </span>
                 </li>
                 <li className="flex items-center">
                   <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
-                  <span>Flexible KI‑Modelle: ChatGPT oder deine firmeneigene Lösung – du entscheidest. </span>
+                  <span>Flexible KI‑Modelle: Du willst ChatGPT nutzen? Oder lieber ein eigenes, internes KI-Modell?
+
+                  Wir beraten unabhängig und finden die Lösung, die zu dir, deinem Team und deinen Daten passt </span>
                 </li>
                 <li className="flex items-center">
                   <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
                   <span>
-                    Automatisierte intelligente Workflows: Spare Zeit und Kosten bei wiederkehrenden Anfragen
+                    Automatisierte intelligente Workflows: Wir identifizieren wiederkehrende Aufgaben und bauen smarte Automatisierungen – damit du dich auf das Wesentliche konzentrieren kannst
+
+                    Von der E-Mail bis zum Kundenservice – alles ist möglich
                   </span>
                 </li>
                 <li className="flex items-center">
-                  <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
-                    <span>
-                      Präzise automatisierte Antworten: Vektor‑Datenbanken für kontextgenaue Ergebnisse.</span>
-                </li>
-                <li className="flex items-center">
-                  <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
-                  <span>Fokus auf Datenschutz & voller Kostenkontrolle</span>
+                  <div className="w-3 
                 </li>
               </ul>
               <div className="mt-6 pt-4 border-t border-white/20">
