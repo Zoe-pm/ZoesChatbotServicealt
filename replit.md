@@ -42,6 +42,7 @@ The application uses three main database tables:
 
 ### Frontend Pages
 - **Home**: Main landing page with hero, features, testimonials, and contact sections
+- **Blog**: Content management page with sample blog posts about AI and automation
 - **ChatbotPage**: Dedicated chatbot interaction page
 - **ChatbotDemo1**: FAQ bot demonstration
 - **ChatbotDemo2**: Customer service bot demonstration
@@ -96,6 +97,7 @@ The application uses three main database tables:
 
 ```
 Changelog:
+- June 27, 2025. Updated color scheme to dark brown/gold theme, added blog page with content management
 - June 25, 2025. Initial setup
 ```
 
