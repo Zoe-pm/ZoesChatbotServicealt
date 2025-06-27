@@ -72,7 +72,7 @@ export default function Hero() {
               </h3>
               <ul className="space-y-3">
                 <li className="flex items-center">
-                  <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
+                  <div className="w-3 h-3 rounded-full bg-[#d4af37] mr-3"></div>
                   <span>
                     Schulungen & Workshops:
                     Wie spare ich mit KI konkret Zeit und Nerven?
@@ -81,11 +81,11 @@ export default function Hero() {
                   </span>
                 </li>
                 <li className="flex items-center">
-                  <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
+                  <div className="w-3 h-3 rounded-full bg-[#d4af37] mr-3"></div>
                   <span>Flexible KI‑Modelle: Ob ChatGPT, eigene KI oder Hybrid – wir finden gemeinsam genau deine Lösung. </span>
                 </li>
                 <li className="flex items-center">
-                  <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
+                  <div className="w-3 h-3 rounded-full bg-[#d4af37] mr-3"></div>
                   <span>
                     Automatisierte intelligente Workflows: Reduziere deine Routine-Jobs- von E-Mails bis Kundenservice läuft alles automatisch. Auf Wunsch mit Lead-Generierung.
 
