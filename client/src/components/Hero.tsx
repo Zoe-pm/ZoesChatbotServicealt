@@ -6,6 +6,17 @@ export default function Hero() {
       <div className="container mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="z-10">
+            <div className="flex items-center mb-6">
+              <img 
+                src="/attached_assets/Logo KI Consulting_1757347820470.png" 
+                alt="KI Consulting Logo" 
+                className="w-16 h-16 rounded-full mr-4 object-cover border-2 border-white/30 shadow-lg"
+                onError={(e) => {
+                  console.error('Logo failed to load in hero');
+                  e.currentTarget.style.display = 'none';
+                }}
+              />
+            </div>
             <h1 className="text-4xl md:text-5xl font-heading font-bold leading-tight mb-4">
               Willkommen bei Zoë's KI Toolbox
             </h1>
