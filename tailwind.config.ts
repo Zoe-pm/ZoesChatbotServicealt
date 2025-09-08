@@ -11,8 +11,9 @@ export default {
         sm: "calc(var(--radius) - 4px)",
       },
       colors: {
-        primary: "#E5A9B5",
-        secondary: "#9B8B93",
+        primary: "#264653",
+        secondary: "#2A9D8F",
+        accent: "#E76F51",
         gray: {
           50: "#F8F7F8",
           100: "#F0EEF0",

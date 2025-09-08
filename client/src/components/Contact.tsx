@@ -96,7 +96,7 @@ export default function Contact() {
                 <p className="text-gray-600 mb-2">E-Mail:</p>
                 <a
                   href="mailto:zoehagenkiconsulting@pm.me"
-                  className="text-primary hover:text-purple-500 transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
+                  className="text-primary hover:text-secondary transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
                 >
                   zoehagenkiconsulting@pm.me
                 </a>
@@ -105,7 +105,7 @@ export default function Contact() {
                 <p className="text-gray-600 mb-2">Telefon:</p>
                 <a
                   href="tel:+4916098627730"
-                  className="text-primary hover:text-purple-500 transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
+                  className="text-primary hover:text-secondary transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
                 >
                   +49 160 98627730
                 </a>
@@ -200,7 +200,7 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full bg-gradient-to-r from-primary to-purple-500 text-white py-3 px-8 rounded-full font-heading font-bold shadow-[0_8px_30px_rgb(219,64,97,0.3)] hover:shadow-[0_12px_40px_rgb(219,64,97,0.4)] hover:-translate-y-1 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
+                className="w-full bg-gradient-to-r from-primary to-secondary text-white py-3 px-8 rounded-full font-heading font-bold shadow-[0_8px_24px_rgba(16,24,40,0.08)] hover:shadow-[0_12px_28px_rgba(16,24,40,0.12)] hover:-translate-y-1 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
               >
                 {isSubmitting ? "Wird gesendet..." : "Nachricht senden"}
               </button>

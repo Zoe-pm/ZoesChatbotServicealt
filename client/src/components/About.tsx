@@ -40,11 +40,11 @@ export default function About() {
   ];
 
   return (
-    <section id="about" className="py-16 md:py-24 px-6 bg-white">
+    <section id="about" className="py-16 md:py-24 px-6 bg-[#F8FAFC]">
       <div className="container mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
           <div className="order-2 md:order-1">
-            <h2 className="text-3xl md:text-4xl font-heading font-bold text-gray-800 mb-4">
+            <h2 className="text-3xl md:text-4xl font-heading font-bold text-[#1F2937] mb-4">
               KI mit Herz & Hirn
             </h2>
             <div className="text-lg text-primary font-medium mb-6">
@@ -69,7 +69,7 @@ export default function About() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
               {benefits.map((benefit, index) => (
                 <div key={index} className="flex items-start">
-                  <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex-shrink-0 flex items-center justify-center text-white mr-3 shadow-lg">
+                  <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-secondary flex-shrink-0 flex items-center justify-center text-white mr-3 shadow-[0_8px_24px_rgba(16,24,40,0.08)]">
                     <FontAwesomeIcon icon={benefit.icon} />
                   </div>
                   <div>
@@ -100,7 +100,7 @@ export default function About() {
                     });
                   }
                 }}
-                className="bg-gradient-to-r from-primary to-purple-500 text-white py-3 px-8 rounded-full font-heading font-bold shadow-[0_10px_30px_rgb(219,64,97,0.3)] hover:shadow-[0_15px_40px_rgb(219,64,97,0.4)] hover:-translate-y-1 transition-all duration-300 inline-block text-center"
+                className="bg-gradient-to-r from-primary to-secondary text-white py-3 px-8 rounded-full font-heading font-bold shadow-[0_8px_24px_rgba(16,24,40,0.08)] hover:shadow-[0_12px_28px_rgba(16,24,40,0.12)] hover:-translate-y-1 transition-all duration-300 inline-block text-center"
               >
                 Kontakt aufnehmen
               </button>
@@ -115,7 +115,7 @@ export default function About() {
 
           <div className="order-1 md:order-2">
             <div className="relative">
-              <div className="rounded-2xl overflow-hidden shadow-2xl bg-gradient-to-br from-pink-100 to-purple-100 p-8">
+              <div className="rounded-2xl overflow-hidden shadow-[0_12px_28px_rgba(16,24,40,0.12)] bg-gradient-to-br from-[#F8FAFC] to-[#F1F5F9] p-8">
                 <div className="mb-8 flex justify-center">
                   <img
                     src="/attached_assets/Zoe Website.jpeg"
@@ -159,8 +159,8 @@ export default function About() {
                 </div>
               </div>
               {/* Decorative elements */}
-              <div className="absolute -bottom-5 -right-5 w-24 h-24 rounded-2xl bg-gradient-to-r from-primary to-purple-500 transform rotate-6 -z-10 shadow-[0_10px_30px_rgb(219,64,97,0.3)]"></div>
-              <div className="absolute -top-5 -left-5 w-24 h-24 rounded-2xl bg-pink-400 transform -rotate-6 -z-10 shadow-[0_10px_30px_rgb(219,64,97,0.3)]"></div>
+              <div className="absolute -bottom-5 -right-5 w-24 h-24 rounded-2xl bg-gradient-to-r from-primary to-secondary transform rotate-6 -z-10 shadow-[0_8px_24px_rgba(16,24,40,0.08)]"></div>
+              <div className="absolute -top-5 -left-5 w-24 h-24 rounded-2xl bg-accent transform -rotate-6 -z-10 shadow-[0_8px_24px_rgba(16,24,40,0.08)]"></div>
             </div>
           </div>
         </div>

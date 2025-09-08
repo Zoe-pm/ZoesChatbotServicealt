@@ -2,7 +2,7 @@ import React from "react";
 
 export default function Footer() {
   return (
-    <footer className="py-12 px-6 bg-gradient-to-r from-primary to-purple-500 text-white" role="contentinfo">
+    <footer className="py-12 px-6 bg-gradient-to-r from-primary to-secondary text-white" role="contentinfo">
       <div className="container mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
           {/* Kontakt */}

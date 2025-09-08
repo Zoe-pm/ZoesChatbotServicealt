@@ -17,7 +17,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="pt-32 pb-20 md:pt-40 md:pb-32 px-6 relative bg-gradient-to-r from-primary to-purple-500 text-white overflow-hidden">
+    <section className="pt-32 pb-20 md:pt-40 md:pb-32 px-6 relative bg-gradient-to-r from-[#264653] to-[#2A9D8F] text-white overflow-hidden">
       <div className="container mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="z-10">
@@ -30,13 +30,13 @@ export default function Hero() {
             <div className="flex flex-col sm:flex-row gap-4">
               <button
                 onClick={handleScrollToProducts}
-                className="bg-white text-primary py-3 px-8 rounded-full font-heading font-bold shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 inline-flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-white"
+                className="bg-white text-primary py-3 px-8 rounded-full font-heading font-bold shadow-[0_8px_24px_rgba(16,24,40,0.08)] hover:shadow-[0_12px_28px_rgba(16,24,40,0.12)] hover:-translate-y-1 transition-all duration-300 inline-flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-white"
               >
                 Jetzt ausprobieren →
               </button>
               <a
                 href="mailto:zoehagenkiconsulting@pm.me"
-                className="bg-white/20 backdrop-blur-sm text-white py-3 px-8 rounded-full font-heading font-bold inline-block text-center hover:bg-white/30 transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-white"
+                className="bg-white/20 backdrop-blur-sm text-white py-3 px-8 rounded-full font-heading font-bold inline-block text-center hover:bg-white/30 transition-all shadow-[0_8px_24px_rgba(16,24,40,0.08)] hover:shadow-[0_12px_28px_rgba(16,24,40,0.12)] focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-white"
               >
                 Persönliches Gespräch buchen
               </a>
