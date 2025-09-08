@@ -1,5 +1,6 @@
 import React from "react";
 import AnimatedBubbles from "./AnimatedBubbles";
+import WaveShape from "./WaveShape";
 
 export default function Hero() {
   const handleScrollToProducts = () => {
@@ -57,6 +58,9 @@ export default function Hero() {
         </div>
       </div>
 
+      {/* Animated Bubbles */}
+      <AnimatedBubbles />
+      
       {/* Wave divider */}
       <WaveShape />
     </section>
