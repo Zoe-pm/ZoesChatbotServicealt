@@ -1,92 +1,156 @@
+
 import React from "react";
 
 export default function Footer() {
   return (
-    <footer className="py-12 px-6 bg-gradient-to-r from-primary to-secondary text-white" role="contentinfo">
+    <footer className="py-12 px-6 bg-gradient-to-r from-primary to-purple-500 text-white">
       <div className="container mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
-          {/* Kontakt */}
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
           <div>
-            <h3 className="text-xl font-heading font-bold mb-6">Kontakt</h3>
-            <div className="space-y-4">
-              <div>
-                <a
-                  href="mailto:zoehagenkiconsulting@pm.me"
-                  className="text-white/80 hover:text-white transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-white"
-                >
-                  Schreib mir
-                </a>
+            <div className="flex items-center mb-6">
+              <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-white mr-3">
+                <span className="text-xs font-bold">KI</span>
               </div>
-              <div>
-                <a
-                  href="tel:+4916098627730"
-                  className="text-white/80 hover:text-white transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-white"
-                >
-                  oder einfach anrufen
-                </a>
-              </div>
-              <div className="pt-4">
-                <a
-                  href="mailto:zoehagenkiconsulting@pm.me?subject=15-Min-Kennenlerntermin"
-                  className="bg-white/20 backdrop-blur-sm text-white py-2 px-6 rounded-full font-heading font-bold inline-block hover:bg-white/30 transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-white"
-                >
-                  15-Min-Kennenlerntermin
-                </a>
-              </div>
+              <h3 className="text-xl font-heading font-bold">
+                <span className="text-white">Zoë's</span> KI Toolbox
+              </h3>
             </div>
+            <p className="text-white/80 mb-6">
+              KI kann klug & freundlich sein – lass uns das gemeinsam zeigen.
+              Maßgeschneiderte Chatbots und KI-Lösungen für dein Business.
+            </p>
           </div>
 
-          {/* Rechtliches */}
           <div>
-            <h3 className="text-xl font-heading font-bold mb-6">Rechtliches</h3>
+            <h4 className="text-lg font-heading font-bold mb-6">Navigation</h4>
             <ul className="space-y-3">
               <li>
                 <button
-                  onClick={(e) => {
-                    e.preventDefault();
-                    const element = document.getElementById("datenschutz-modal");
+                  onClick={() => {
+                    const element = document.getElementById("features");
                     if (element) {
-                      element.style.display = "flex";
+                      const offset = 80;
+                      const elementPosition = element.getBoundingClientRect().top;
+                      const offsetPosition = elementPosition + window.pageYOffset - offset;
+                      window.scrollTo({
+                        top: offsetPosition,
+                        behavior: "smooth",
+                      });
                     }
                   }}
-                  className="text-white/80 hover:text-white transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-white"
+                  className="text-white/80 hover:text-white transition-all"
                 >
-                  Datenschutz
+                  Vorteile
                 </button>
               </li>
               <li>
                 <button
-                  onClick={(e) => {
-                    e.preventDefault();
-                    const element = document.getElementById("imprint-modal");
+                  onClick={() => {
+                    const element = document.getElementById("how-it-works");
                     if (element) {
-                      element.style.display = "flex";
+                      const offset = 80;
+                      const elementPosition = element.getBoundingClientRect().top;
+                      const offsetPosition = elementPosition + window.pageYOffset - offset;
+                      window.scrollTo({
+                        top: offsetPosition,
+                        behavior: "smooth",
+                      });
                     }
                   }}
-                  className="text-white/80 hover:text-white transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-white"
+                  className="text-white/80 hover:text-white transition-all"
                 >
-                  Impressum
+                  So funktioniert's
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => {
+                    const element = document.getElementById("about");
+                    if (element) {
+                      const offset = 80;
+                      const elementPosition = element.getBoundingClientRect().top;
+                      const offsetPosition = elementPosition + window.pageYOffset - offset;
+                      window.scrollTo({
+                        top: offsetPosition,
+                        behavior: "smooth",
+                      });
+                    }
+                  }}
+                  className="text-white/80 hover:text-white transition-all"
+                >
+                  Über mich
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => {
+                    const element = document.getElementById("contact");
+                    if (element) {
+                      const offset = 80;
+                      const elementPosition = element.getBoundingClientRect().top;
+                      const offsetPosition = elementPosition + window.pageYOffset - offset;
+                      window.scrollTo({
+                        top: offsetPosition,
+                        behavior: "smooth",
+                      });
+                    }
+                  }}
+                  className="text-white/80 hover:text-white transition-all"
+                >
+                  Kontakt
                 </button>
               </li>
             </ul>
           </div>
 
-          {/* Barrierefreiheit */}
           <div>
-            <h3 className="text-xl font-heading font-bold mb-6">Barrierefreiheit</h3>
-            <div className="space-y-3 text-white/80 text-sm">
-              <p>Diese Seite ist mit der Tastatur nutzbar (Tab/Shift+Tab).</p>
-              <p>Kontraste nach WCAG AA sichergestellt.</p>
-              <p>PDFs sind barrierearm. Auf Wunsch stellen wir Inhalte in HTML bereit.</p>
-              <div className="pt-2">
+            <h4 className="text-lg font-heading font-bold mb-6">
+              Leistungen
+            </h4>
+            <ul className="space-y-3">
+              <li>
                 <a
-                  href="mailto:zoehagenkiconsulting@pm.me?subject=Barrierefreiheit%20Feedback"
-                  className="text-white/80 hover:text-white transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-white"
+                  href="#"
+                  className="text-white/80 hover:text-white transition-all"
                 >
-                  Barrierefreiheit & Feedback
+                  RAGbots & Chatbots
                 </a>
-              </div>
-            </div>
+              </li>
+              <li>
+                <a
+                  href="#"
+                  className="text-white/80 hover:text-white transition-all"
+                >
+                  LLM-Integrationen
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#"
+                  className="text-white/80 hover:text-white transition-all"
+                >
+                  n8n Automatisierungen
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#"
+                  className="text-white/80 hover:text-white transition-all"
+                >
+                  Vektor-Datenbanken
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="text-lg font-heading font-bold mb-6">Für wen?</h4>
+            <ul className="space-y-3">
+              <li className="text-white/80">Selbstständige & Coaches</li>
+              <li className="text-white/80">Kleine und mittlere Unternehmen</li>
+              <li className="text-white/80">Kreative & Dienstleister</li>
+              <li className="text-white/80">Alle, die smart wachsen wollen</li>
+            </ul>
           </div>
         </div>
 
@@ -95,14 +159,33 @@ export default function Footer() {
             © {new Date().getFullYear()} Zoë Bahati Hagen • KI mit Herz & Hirn.
             Alle Rechte vorbehalten.
           </p>
-          <div className="flex items-center">
-            <img 
-              src="/images/logo.svg"
-              alt="Zoë's KI Toolbox Logo"
-              className="w-8 h-8"
-              width="32"
-              height="32"
-            />
+          <div className="flex space-x-4">
+            <a
+              href="#"
+              onClick={(e) => {
+                e.preventDefault();
+                const element = document.getElementById("datenschutz-modal");
+                if (element) {
+                  element.style.display = "flex";
+                }
+              }}
+              className="text-white/80 hover:text-white transition-all"
+            >
+              Datenschutz
+            </a>
+            <a
+              href="#"
+              onClick={(e) => {
+                e.preventDefault();
+                const element = document.getElementById("imprint-modal");
+                if (element) {
+                  element.style.display = "block";
+                }
+              }}
+              className="text-white/80 hover:text-white transition-all"
+            >
+              Impressum
+            </a>
           </div>
         </div>
       </div>

@@ -1,228 +1,147 @@
-import React, { useState } from "react";
+import { useState } from "react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faMapMarkerAlt, faPhoneAlt, faEnvelope } from "@fortawesome/free-solid-svg-icons";
+import { faFacebookF, faInstagram, faTwitter, faPinterestP } from "@fortawesome/free-brands-svg-icons";
+import { useToast } from "@/hooks/use-toast";
+import { apiRequest } from "@/lib/queryClient";
 
 export default function Contact() {
+  const { toast } = useToast();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
-    message: "",
+    message: ""
   });
-  const [errors, setErrors] = useState<Record<string, string>>({});
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const validateForm = () => {
-    const newErrors: Record<string, string> = {};
-
-    if (!formData.name.trim()) {
-      newErrors.name = "Name ist erforderlich";
-    }
-
-    if (!formData.email.trim()) {
-      newErrors.email = "E-Mail ist erforderlich";
-    } else if (!/\S+@\S+\.\S+/.test(formData.email)) {
-      newErrors.email = "Bitte geben Sie eine gültige E-Mail-Adresse ein";
-    }
-
-    if (!formData.message.trim()) {
-      newErrors.message = "Nachricht ist erforderlich";
-    }
-
-    setErrors(newErrors);
-    return Object.keys(newErrors).length === 0;
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    const { id, value } = e.target;
+    setFormData((prev) => ({
+      ...prev,
+      [id]: value
+    }));
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-
-    if (!validateForm()) {
+    
+    if (!formData.name || !formData.email || !formData.message) {
+      toast({
+        title: "Missing information",
+        description: "Please fill out all fields",
+        variant: "destructive"
+      });
       return;
     }
-
+    
     setIsSubmitting(true);
-
+    
     try {
-      const response = await fetch("/api/contact", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(formData),
+      await apiRequest('POST', '/api/contact', formData);
+      
+      toast({
+        title: "Message sent!",
+        description: "We'll get back to you soon",
+        variant: "default"
       });
-
-      if (response.ok) {
-        alert("Nachricht erfolgreich gesendet!");
-        setFormData({ name: "", email: "", message: "" });
-        setErrors({});
-      } else {
-        alert("Fehler beim Senden der Nachricht. Bitte versuchen Sie es erneut.");
-      }
+      
+      setFormData({
+        name: "",
+        email: "",
+        message: ""
+      });
     } catch (error) {
-      console.error("Error:", error);
-      alert("Fehler beim Senden der Nachricht. Bitte versuchen Sie es erneut.");
+      toast({
+        title: "Something went wrong",
+        description: "Please try again later",
+        variant: "destructive"
+      });
     } finally {
       setIsSubmitting(false);
     }
   };
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    const { name, value } = e.target;
-    setFormData(prev => ({ ...prev, [name]: value }));
-
-    // Clear error when user starts typing
-    if (errors[name]) {
-      setErrors(prev => ({ ...prev, [name]: "" }));
-    }
-  };
-
   return (
-    <section id="kontakt" className="py-16 md:py-24 px-6 bg-gradient-to-br from-amber-100 to-yellow-200">
-      <div className="container mx-auto max-w-4xl">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-heading font-bold text-gray-800 mb-4">
-            Ich freue mich auf dich!
-          </h2>
-          <p className="text-lg text-gray-600 mb-8">
-            Lass uns gemeinsam deinen KI-Assistenten entwickeln. Kostenloses
-            Erstgespräch, faire Preise, keine Abo-Falle.
-          </p>
-        </div>
-
+    <section id="contact" className="py-16 md:py-24 px-6 bg-white">
+      <div className="container mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-          {/* Contact Info */}
-          <div className="bg-white bg-opacity-70 p-8 rounded-lg shadow-lg">
-            <h3 className="text-xl font-heading font-bold text-gray-800 mb-6">
-              Lass uns direkt sprechen
-            </h3>
-            <div className="space-y-4">
-              <div>
-                <p className="text-gray-700 font-medium mb-2">E-Mail:</p>
-                <a
-                  href="mailto:zoehagenkiconsulting@pm.me"
-                  className="text-primary hover:text-secondary transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
-                >
-                  zoehagenkiconsulting@pm.me
-                </a>
+          <div>
+            <h2 className="text-3xl md:text-4xl font-heading font-bold text-gray-800 mb-4">💌 Willkommen bei Zoë's KI Toolbox</h2>
+            <p className="text-gray-600 mb-8">
+              Du hast Fragen, Ideen oder willst einfach mal plaudern? Sag mir, wie ich dir helfen kann.
+            </p>
+            
+            <div className="space-y-6 mb-8">
+              <div className="flex items-start">
+                <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex-shrink-0 flex items-center justify-center text-white mr-4">
+                  <FontAwesomeIcon icon={faMapMarkerAlt} />
+                </div>
+                <div>
+                  <h4 className="font-heading font-bold text-gray-800 mb-1">Standort</h4>
+                  <p className="text-gray-600">Berlin</p>
+                </div>
               </div>
-              <div>
-                <p className="text-gray-700 font-medium mb-2">Telefon:</p>
-                <a
-                  href="tel:+4916098627730"
-                  className="text-primary hover:text-secondary transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
-                >
-                  +49 160 98627730
-                </a>
+              
+              <div className="flex items-start">
+                <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex-shrink-0 flex items-center justify-center text-white mr-4">
+                  <FontAwesomeIcon icon={faPhoneAlt} />
+                </div>
+                <div>
+                  <h4 className="font-heading font-bold text-gray-800 mb-1">Telefon</h4>
+                  <p className="text-gray-600">+49 (0) 171986277</p>
+                </div>
+              </div>
+              
+              <div className="flex items-start">
+                <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex-shrink-0 flex items-center justify-center text-white mr-4">
+                  <FontAwesomeIcon icon={faEnvelope} />
+                </div>
+                <div>
+                  <h4 className="font-heading font-bold text-gray-800 mb-1">Email</h4>
+                  <p className="text-gray-600">zoe-kiconsulting(at)pm.me</p>
+                </div>
               </div>
             </div>
-            <div className="mt-8 pt-8 border-t border-gray-300">
-              <h4 className="text-lg font-heading font-bold text-gray-800 mb-4">Wichtige Hinweise</h4>
-              <ul className="list-disc list-inside text-gray-700 space-y-2">
-                <li>
-                  <span className="font-bold">Datenschutz:</span> Deine Daten werden vertraulich behandelt.
-                  <a href="/datenschutz" className="text-primary hover:underline ml-1">Mehr Infos</a>
-                </li>
-                <li>
-                  <span className="font-bold">DSGVO-Konformität:</span> Wir halten uns strikt an die Datenschutzgrundverordnung.
-                  <a href="/datenschutz" className="text-primary hover:underline ml-1">Mehr Infos</a>
-                </li>
-              </ul>
+            
+            <div className="flex space-x-4">
+              <a href="#" className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex items-center justify-center text-white hover:shadow-lg transition-all duration-300" aria-label="Facebook">
+                <FontAwesomeIcon icon={faFacebookF} />
+              </a>
+              <a href="#" className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex items-center justify-center text-white hover:shadow-lg transition-all duration-300" aria-label="Instagram">
+                <FontAwesomeIcon icon={faInstagram} />
+              </a>
+              <a href="#" className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex items-center justify-center text-white hover:shadow-lg transition-all duration-300" aria-label="Twitter">
+                <FontAwesomeIcon icon={faTwitter} />
+              </a>
+              <a href="#" className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex items-center justify-center text-white hover:shadow-lg transition-all duration-300" aria-label="Pinterest">
+                <FontAwesomeIcon icon={faPinterestP} />
+              </a>
             </div>
           </div>
-
-          {/* Contact Form */}
-          <div className="bg-white bg-opacity-70 p-8 rounded-lg shadow-lg">
-            <form onSubmit={handleSubmit} noValidate>
-              <div className="mb-6">
-                <label 
-                  htmlFor="name" 
-                  className="block text-gray-700 font-medium mb-2"
-                >
-                  Dein Name <span className="text-red-500" aria-label="Pflichtfeld">*</span>
-                </label>
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  value={formData.name}
-                  onChange={handleChange}
-                  className={`w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary ${
-                    errors.name ? "border-red-500" : "border-gray-300"
-                  }`}
-                  placeholder="Dein Name"
-                  aria-invalid={!!errors.name}
-                  aria-describedby={errors.name ? "name-error" : undefined}
-                />
-                {errors.name && (
-                  <p id="name-error" className="text-red-500 text-sm mt-1" role="alert">
-                    {errors.name}
-                  </p>
-                )}
+          
+          <div className="bg-gray-50 rounded-2xl p-6 md:p-8 shadow-md">
+            <h3 className="text-2xl font-heading font-bold text-gray-800 mb-6">Kontaktiere uns direkt ✨</h3>
+            
+            <div className="mb-8 text-center">
+              <div className="w-20 h-20 rounded-full bg-gradient-to-r from-primary to-purple-500 mx-auto flex items-center justify-center text-white mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M8 15c4.418 0 8-3.134 8-7s-3.582-7-8-7-8 3.134-8 7c0 1.76.743 3.37 1.97 4.6-.097 1.016-.417 2.13-.771 2.966-.079.186.074.394.273.362 2.256-.37 3.597-.938 4.18-1.234A9.06 9.06 0 0 0 8 15z"/>
+                  <path d="M5 8a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/>
+                </svg>
               </div>
-
-              <div className="mb-6">
-                <label 
-                  htmlFor="email" 
-                  className="block text-gray-700 font-medium mb-2"
-                >
-                  Deine E-Mail <span className="text-red-500" aria-label="Pflichtfeld">*</span>
-                </label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  value={formData.email}
-                  onChange={handleChange}
-                  className={`w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary ${
-                    errors.email ? "border-red-500" : "border-gray-300"
-                  }`}
-                  placeholder="deine.email@beispiel.de"
-                  aria-invalid={!!errors.email}
-                  aria-describedby={errors.email ? "email-error" : undefined}
-                />
-                {errors.email && (
-                  <p id="email-error" className="text-red-500 text-sm mt-1" role="alert">
-                    {errors.email}
-                  </p>
-                )}
-              </div>
-
-              <div className="mb-6">
-                <label 
-                  htmlFor="message" 
-                  className="block text-gray-700 font-medium mb-2"
-                >
-                  Deine Nachricht <span className="text-red-500" aria-label="Pflichtfeld">*</span>
-                </label>
-                <textarea
-                  id="message"
-                  name="message"
-                  rows={5}
-                  value={formData.message}
-                  onChange={handleChange}
-                  className={`w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary ${
-                    errors.message ? "border-red-500" : "border-gray-300"
-                  }`}
-                  placeholder="Erzähl uns von deinem Projekt..."
-                  aria-invalid={!!errors.message}
-                  aria-describedby={errors.message ? "message-error" : undefined}
-                />
-                {errors.message && (
-                  <p id="message-error" className="text-red-500 text-sm mt-1" role="alert">
-                    {errors.message}
-                  </p>
-                )}
-              </div>
-
-              <button
-                type="submit"
-                disabled={isSubmitting}
-                className="w-full bg-gradient-to-r from-primary to-secondary text-white py-3 px-8 rounded-full font-heading font-bold shadow-[0_8px_24px_rgba(16,24,40,0.08)] hover:shadow-[0_12px_28px_rgba(16,24,40,0.12)] hover:-translate-y-1 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
-              >
-                {isSubmitting ? "Wird gesendet..." : "Nachricht senden"}
-              </button>
-
-              <p className="text-sm text-gray-500 mt-4">
-                <span className="text-red-500">*</span> Pflichtfelder
+              <p className="text-gray-700 mb-4">
+                Nutze den Chat-Bot in der unteren rechten Ecke, um direkt mit uns in Kontakt zu treten.
               </p>
-            </form>
+              <p className="text-gray-600 text-sm">
+                Der Chat-Bot ist rund um die Uhr für deine Anfragen verfügbar und die einfachste Möglichkeit, uns deine Ideen und Fragen mitzuteilen.
+              </p>
+            </div>
+            
+            <button 
+              className="bg-gradient-to-r from-primary to-purple-500 text-white py-3 px-8 rounded-full font-heading font-bold shadow-lg shadow-primary/30 hover:shadow-xl hover:shadow-primary/40 hover:-translate-y-1 transition-all duration-300 w-full"
+            >
+              Contact Us
+            </button>
           </div>
         </div>
       </div>

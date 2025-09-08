@@ -11,21 +11,8 @@ export default {
         sm: "calc(var(--radius) - 4px)",
       },
       colors: {
-        primary: "#264653",
-        secondary: "#2A9D8F", 
-        accent: "#E76F51",
-        sand: {
-          50: "#FDF8F3",
-          100: "#F5E6D3",
-          200: "#E8D5B7",
-          300: "#D4C4A8",
-          400: "#C4B599",
-          500: "#B5A789",
-          600: "#A0937A",
-          700: "#8B7F6B",
-          800: "#76695C",
-          900: "#61534D"
-        },
+        primary: "#E5A9B5",
+        secondary: "#9B8B93",
         gray: {
           50: "#F8F7F8",
           100: "#F0EEF0",
@@ -47,6 +34,11 @@ export default {
         popover: {
           DEFAULT: "hsl(var(--popover))",
           foreground: "hsl(var(--popover-foreground))",
+        },
+        
+        secondary: {
+          DEFAULT: "hsl(var(--secondary))",
+          foreground: "hsl(var(--secondary-foreground))",
         },
         muted: {
           DEFAULT: "hsl(var(--muted))",

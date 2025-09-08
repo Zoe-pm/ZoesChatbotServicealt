@@ -40,25 +40,65 @@ export default function About() {
   ];
 
   return (
-    <section id="about" className="py-16 md:py-24 px-6 bg-[#F5E6D3]">
+    <section id="about" className="py-16 md:py-24 px-6 bg-white">
       <div className="container mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
-          <div className="order-2 md:order-1">
-            <h2 className="text-3xl md:text-4xl font-heading font-bold text-[#1F2937] mb-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+          <div>
+            <div className="relative">
+              <div className="rounded-2xl overflow-hidden shadow-xl bg-gradient-to-br from-pink-100 to-purple-100 p-8">
+                <div className="text-center">
+                  <div className="text-4xl mb-4">🌸</div>
+                  <h3 className="font-heading font-bold text-2xl mb-4 text-gray-700">
+                    Für wen ist das was?
+                  </h3>
+                  <ul className="space-y-3 text-left">
+                    <li className="flex items-start">
+                      <span className="text-pink-500 mr-2">•</span>
+                      <span className="text-gray-700">
+                        Selbstständige & Coaches, die mehr Zeit für ihre
+                        Kund:innen wollen
+                      </span>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="text-pink-500 mr-2">•</span>
+                      <span className="text-gray-700">
+                        KMU, die interne Abläufe automatisieren oder automatisch
+                        Leads generieren wollen
+                      </span>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="text-pink-500 mr-2">•</span>
+                      <span className="text-gray-700">
+                        Kreative, Dienstleisterinnen & alle, die smart wachsen
+                        wollen – mit einem charmanten Chatbot oder workflows an ihrer Seite
+                      </span>
+                    </li>
+                  </ul>
+                  <div className="mt-6 text-xl">✨</div>
+                </div>
+              </div>
+              {/* Decorative elements */}
+              <div className="absolute -bottom-5 -right-5 w-24 h-24 rounded-2xl bg-gradient-to-r from-primary to-purple-500 transform rotate-6 -z-10"></div>
+              <div className="absolute -top-5 -left-5 w-24 h-24 rounded-2xl bg-pink-400 transform -rotate-6 -z-10"></div>
+            </div>
+          </div>
+
+          <div>
+            <h2 className="text-3xl md:text-4xl font-heading font-bold text-gray-800 mb-4">
               KI mit Herz & Hirn
             </h2>
             <div className="text-lg text-primary font-medium mb-6">
               Hey du! Schön, dass du da bist. ✨
             </div>
             <p className="text-gray-600 mb-4">
-              Ich bin Zoe´s KI-Toolbox – deine Beratung für clevere KI-Lösungen mit
-              Persönlichkeit. Ich baue maßgeschneiderte Chatbots, die dein Team
+              Wir sind Zoe´s KI-Toolbox – Beraterung für clevere KI-Lösungen mit
+              Persönlichkeit. Wir bauen maßgeschneiderte Chatbots, die dein Team
               entlasten, deine Kunden begeistern und dir Zeit sparen – ganz ohne
               Hokuspokus.
             </p>
             <p className="text-gray-600 mb-6">
               Ob Terminbuchung, Kundenservice, interne Prozesse oder einfach
-              smarte Unterstützung rund um die Uhr: Meine Chatbots sind wie
+              smarte Unterstützung rund um die Uhr: Unsere Chatbots sind wie
               kleine digitale Assistentinnen – freundlich, effizient und genau
               auf dich abgestimmt.
             </p>
@@ -69,7 +109,7 @@ export default function About() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
               {benefits.map((benefit, index) => (
                 <div key={index} className="flex items-start">
-                  <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-secondary flex-shrink-0 flex items-center justify-center text-white mr-3 shadow-[0_8px_24px_rgba(16,24,40,0.08)]">
+                  <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex-shrink-0 flex items-center justify-center text-white mr-3">
                     <FontAwesomeIcon icon={benefit.icon} />
                   </div>
                   <div>
@@ -100,7 +140,7 @@ export default function About() {
                     });
                   }
                 }}
-                className="bg-gradient-to-r from-primary to-secondary text-white py-3 px-8 rounded-full font-heading font-bold shadow-[0_8px_24px_rgba(16,24,40,0.08)] hover:shadow-[0_12px_28px_rgba(16,24,40,0.12)] hover:-translate-y-1 transition-all duration-300 inline-block text-center"
+                className="bg-gradient-to-r from-primary to-purple-500 text-white py-3 px-8 rounded-full font-heading font-bold shadow-lg shadow-primary/30 hover:shadow-xl hover:shadow-primary/40 hover:-translate-y-1 transition-all duration-300 inline-block text-center"
               >
                 Kontakt aufnehmen
               </button>
@@ -110,57 +150,6 @@ export default function About() {
                   zeigen 🌟
                 </span>
               </p>
-            </div>
-          </div>
-
-          <div className="order-1 md:order-2">
-            <div className="relative">
-              <div className="rounded-2xl overflow-hidden shadow-[0_12px_28px_rgba(16,24,40,0.12)] bg-gradient-to-br from-[#F8FAFC] to-[#F1F5F9] p-8">
-                <div className="mb-8 flex justify-center">
-                  <img
-                    src="/attached_assets/Zoe Website.jpeg"
-                    alt="Zoë Bahati Hagen"
-                    className="rounded-full w-48 h-48 object-cover border-4 border-white shadow-lg"
-                    onError={(e) => {
-                      console.error('Image failed to load');
-                      e.currentTarget.style.display = 'none';
-                    }}
-                  />
-                </div>
-                <div className="text-center">
-                  <div className="text-4xl mb-4">🌸</div>
-                  <h3 className="font-heading font-bold text-2xl mb-4 text-gray-700">
-                    Für wen ist das was?
-                  </h3>
-                  <ul className="space-y-3 text-left">
-                    <li className="flex items-start">
-                      <span className="text-secondary mr-2">•</span>
-                      <span className="text-gray-700">
-                        Selbstständige & Coaches, die mehr Zeit für ihre
-                        Kund:innen wollen
-                      </span>
-                    </li>
-                    <li className="flex items-start">
-                      <span className="text-secondary mr-2">•</span>
-                      <span className="text-gray-700">
-                        KMU, die interne Abläufe automatisieren oder automatisch
-                        Leads generieren wollen
-                      </span>
-                    </li>
-                    <li className="flex items-start">
-                      <span className="text-secondary mr-2">•</span>
-                      <span className="text-gray-700">
-                        Kreative, Dienstleisterinnen & alle, die smart wachsen
-                        wollen – mit einem charmanten Chatbot oder workflows an ihrer Seite
-                      </span>
-                    </li>
-                  </ul>
-                  <div className="mt-6 text-xl">✨</div>
-                </div>
-              </div>
-              {/* Decorative elements */}
-              <div className="absolute -bottom-5 -right-5 w-24 h-24 rounded-2xl bg-gradient-to-r from-primary to-secondary transform rotate-6 -z-10 shadow-[0_8px_24px_rgba(16,24,40,0.08)]"></div>
-              <div className="absolute -top-5 -left-5 w-24 h-24 rounded-2xl bg-accent transform -rotate-6 -z-10 shadow-[0_8px_24px_rgba(16,24,40,0.08)]"></div>
             </div>
           </div>
         </div>

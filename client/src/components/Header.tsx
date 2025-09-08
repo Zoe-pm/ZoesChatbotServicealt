@@ -1,4 +1,3 @@
-
 import { useState, useEffect } from "react";
 
 interface HeaderProps {
@@ -41,47 +40,48 @@ export default function Header({
       className={`w-full py-4 px-6 bg-white fixed top-0 z-50 transition-all duration-300 ${
         isScrolled ? "shadow-md" : "shadow-sm"
       }`}
-      role="banner"
     >
       <div className="container mx-auto">
         <div className="flex justify-between items-center">
           {/* Logo */}
           <div className="flex items-center">
-            <img 
-              src="/images/logo.svg"
-              alt="Zoë's KI Toolbox Logo"
-              className="w-12 h-12 mr-3"
-              width="48"
-              height="48"
-            />
+            <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex items-center justify-center text-white mr-3">
+              <span className="text-xs font-bold">KI</span>
+            </div>
             <h1 className="text-2xl font-heading font-bold text-gray-800">
               <span className="text-primary">Zoë's</span> KI Toolbox
             </h1>
           </div>
 
           {/* Navigation */}
-          <nav className="hidden md:flex items-center space-x-6" role="navigation" aria-label="Hauptnavigation">
+          <nav className="hidden md:flex items-center space-x-6">
             <button
               onClick={() => window.location.href = "/"}
-              className="font-heading font-medium text-gray-700 hover:text-primary transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
+              className="font-heading font-medium text-gray-700 hover:text-primary transition-all"
             >
               Home
             </button>
             <button
-              onClick={() => handleNavClick("produkte")}
-              className="font-heading font-medium text-gray-700 hover:text-primary transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
+              onClick={() => handleNavClick("features")}
+              className="font-heading font-medium text-gray-700 hover:text-primary transition-all"
             >
-              Produkte
+              Services
             </button>
             <button
-              onClick={() => handleNavClick("warum")}
-              className="font-heading font-medium text-gray-700 hover:text-primary transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
+              onClick={() => handleNavClick("how-it-works")}
+              className="font-heading font-medium text-gray-700 hover:text-primary transition-all"
             >
-              Warum das zählt
+              Wie es funktioniert
             </button>
             <button
-              onClick={() => handleNavClick("kontakt")}
-              className="font-heading font-medium text-gray-700 hover:text-primary transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
+              onClick={() => handleNavClick("about")}
+              className="font-heading font-medium text-gray-700 hover:text-primary transition-all"
+            >
+              Über uns
+            </button>
+            <button
+              onClick={() => handleNavClick("contact")}
+              className="font-heading font-medium text-gray-700 hover:text-primary transition-all"
             >
               Kontakt
             </button>
@@ -90,10 +90,8 @@ export default function Header({
           {/* Mobile menu button */}
           <div className="block md:hidden">
             <button
-              className="text-gray-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
+              className="text-gray-800 focus:outline-none"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              aria-expanded={isMobileMenuOpen}
-              aria-label="Menü öffnen/schließen"
             >
               <span className="text-xl font-bold">
                 {isMobileMenuOpen ? "×" : "≡"}
@@ -104,34 +102,40 @@ export default function Header({
 
         {/* Mobile Navigation Menu */}
         {isMobileMenuOpen && (
-          <nav className="md:hidden mt-4 pb-2" role="navigation" aria-label="Mobile Navigation">
+          <div className="md:hidden mt-4 pb-2">
             <div className="flex flex-col space-y-3">
               <button
                 onClick={() => window.location.href = "/"}
-                className="font-heading font-medium py-2 hover:text-primary transition-all text-left focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
+                className="font-heading font-medium py-2 hover:text-primary transition-all text-left"
               >
                 Home
               </button>
               <button
-                onClick={() => handleNavClick("produkte")}
-                className="font-heading font-medium py-2 hover:text-primary transition-all text-left focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
+                onClick={() => handleNavClick("features")}
+                className="font-heading font-medium py-2 hover:text-primary transition-all text-left"
               >
-                Produkte
+                Services
               </button>
               <button
-                onClick={() => handleNavClick("warum")}
-                className="font-heading font-medium py-2 hover:text-primary transition-all text-left focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
+                onClick={() => handleNavClick("how-it-works")}
+                className="font-heading font-medium py-2 hover:text-primary transition-all text-left"
               >
-                Warum das zählt
+                Wie es funktioniert
               </button>
               <button
-                onClick={() => handleNavClick("kontakt")}
-                className="font-heading font-medium py-2 hover:text-primary transition-all text-left focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
+                onClick={() => handleNavClick("about")}
+                className="font-heading font-medium py-2 hover:text-primary transition-all text-left"
+              >
+                Über uns
+              </button>
+              <button
+                onClick={() => handleNavClick("contact")}
+                className="font-heading font-medium py-2 hover:text-primary transition-all text-left"
               >
                 Kontakt
               </button>
             </div>
-          </nav>
+          </div>
         )}
       </div>
     </header>
