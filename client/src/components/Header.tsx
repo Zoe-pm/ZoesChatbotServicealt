@@ -46,13 +46,13 @@ export default function Header({
           {/* Logo */}
           <div className="flex items-center">
             <img 
-              src="/attached_assets/Logo KI Consulting_1757347820470.png" 
+              src="/attached_assets/image_1757347779072.png" 
               alt="KI Consulting Logo" 
               className="w-10 h-10 rounded-full mr-3 object-cover"
               onError={(e) => {
                 console.error('Logo failed to load');
                 // Fallback to text badge if image fails
-                e.currentTarget.outerHTML = `<div class="w-10 h-10 rounded-full bg-gradient-to-r from-[#d4af37] to-[#f4d03f] flex items-center justify-center text-[#2c1810] mr-3"><span class="text-xs font-bold">KI</span></div>`;
+                e.currentTarget.outerHTML = `<div class="w-10 h-10 rounded-full bg-gradient-to-r from-pink-400 to-purple-500 flex items-center justify-center text-white mr-3"><span class="text-xs font-bold">KI</span></div>`;
               }}
             />
             <h1 className="text-2xl font-heading font-bold text-white">

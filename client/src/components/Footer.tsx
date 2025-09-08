@@ -9,7 +9,7 @@ export default function Footer() {
           <div>
             <div className="flex items-center mb-6">
               <img 
-                src="/attached_assets/Logo KI Consulting_1757347820470.png" 
+                src="/attached_assets/image_1757347779072.png" 
                 alt="KI Consulting Logo" 
                 className="w-10 h-10 rounded-full mr-3 object-cover border-2 border-white/20"
                 onError={(e) => {

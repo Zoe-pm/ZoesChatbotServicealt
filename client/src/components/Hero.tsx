@@ -8,7 +8,7 @@ export default function Hero() {
           <div className="z-10">
             <div className="flex items-center mb-6">
               <img 
-                src="/attached_assets/Logo KI Consulting_1757347820470.png" 
+                src="/attached_assets/image_1757347779072.png" 
                 alt="KI Consulting Logo" 
                 className="w-16 h-16 rounded-full mr-4 object-cover border-2 border-white/30 shadow-lg"
                 onError={(e) => {
