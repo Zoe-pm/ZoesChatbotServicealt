@@ -37,7 +37,7 @@ export default function Header({
 
   return (
     <header
-      className={`w-full py-4 px-6 bg-gradient-to-r from-pink-400/95 via-pink-500/95 to-red-500/95 backdrop-blur-md fixed top-0 z-50 transition-all duration-300 ${
+      className={`w-full py-4 px-6 bg-white fixed top-0 z-50 transition-all duration-300 ${
         isScrolled ? "shadow-md" : "shadow-sm"
       }`}
     >
@@ -46,49 +46,44 @@ export default function Header({
           {/* Logo */}
           <div className="flex items-center">
             <img 
-              src="/attached_assets/image_1757347779072.png" 
-              alt="KI Consulting Logo" 
-              className="w-10 h-10 rounded-full mr-3 object-cover"
-              onError={(e) => {
-                console.error('Logo failed to load');
-                // Fallback to text badge if image fails
-                e.currentTarget.outerHTML = `<div class="w-10 h-10 rounded-full bg-gradient-to-r from-pink-400 to-purple-500 flex items-center justify-center text-white mr-3"><span class="text-xs font-bold">KI</span></div>`;
-              }}
+              src="/Zoe Website.jpeg"
+              alt="Zoë Bahati Hagen"
+              className="w-12 h-12 rounded-full object-cover border-2 border-primary mr-3"
             />
-            <h1 className="text-2xl font-heading font-bold text-white">
-              <span className="text-white">Zoë's</span> KI Toolbox
+            <h1 className="text-2xl font-heading font-bold text-gray-800">
+              <span className="text-primary">Zoë's</span> KI Toolbox
             </h1>
           </div>
 
           {/* Navigation */}
           <nav className="hidden md:flex items-center space-x-6">
             <button
-              onClick={() => handleNavClick("features")}
-              className="font-heading font-medium text-white hover:text-white/80 transition-all focus:outline-none focus:ring-2 focus:ring-white/50 rounded px-2 py-1"
+              onClick={() => window.location.href = "/"}
+              className="font-heading font-medium text-gray-700 hover:text-primary transition-all"
             >
-              Vorteile
+              Home
             </button>
             <button
               onClick={() => handleNavClick("features")}
-              className="font-heading font-medium text-white hover:text-white/80 transition-all focus:outline-none focus:ring-2 focus:ring-white/50 rounded px-2 py-1"
+              className="font-heading font-medium text-gray-700 hover:text-primary transition-all"
             >
-              Lösungen
+              Services
             </button>
             <button
-              onClick={() => handleNavClick("pricing")}
-              className="font-heading font-medium text-white hover:text-white/80 transition-all focus:outline-none focus:ring-2 focus:ring-white/50 rounded px-2 py-1"
+              onClick={() => handleNavClick("how-it-works")}
+              className="font-heading font-medium text-gray-700 hover:text-primary transition-all"
             >
-              Preise
+              Wie es funktioniert
             </button>
             <button
               onClick={() => handleNavClick("about")}
-              className="font-heading font-medium text-white hover:text-white/80 transition-all focus:outline-none focus:ring-2 focus:ring-white/50 rounded px-2 py-1"
+              className="font-heading font-medium text-gray-700 hover:text-primary transition-all"
             >
               Über uns
             </button>
             <button
               onClick={() => handleNavClick("contact")}
-              className="bg-white/20 backdrop-blur-sm text-white py-2 px-6 rounded-full font-heading font-bold hover:bg-white/30 border border-white/20 hover:border-white/40 transition-all focus:outline-none focus:ring-2 focus:ring-white/50"
+              className="font-heading font-medium text-gray-700 hover:text-primary transition-all"
             >
               Kontakt
             </button>
@@ -97,7 +92,7 @@ export default function Header({
           {/* Mobile menu button */}
           <div className="block md:hidden">
             <button
-              className="text-white focus:outline-none"
+              className="text-gray-800 focus:outline-none"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             >
               <span className="text-xl font-bold">
@@ -112,32 +107,32 @@ export default function Header({
           <div className="md:hidden mt-4 pb-2">
             <div className="flex flex-col space-y-3">
               <button
-                onClick={() => handleNavClick("features")}
-                className="font-heading font-medium py-2 text-white hover:text-white/80 transition-all text-left"
+                onClick={() => window.location.href = "/"}
+                className="font-heading font-medium py-2 hover:text-primary transition-all text-left"
               >
-                Vorteile
+                Home
               </button>
               <button
                 onClick={() => handleNavClick("features")}
-                className="font-heading font-medium py-2 text-white hover:text-white/80 transition-all text-left"
+                className="font-heading font-medium py-2 hover:text-primary transition-all text-left"
               >
-                Lösungen
+                Services
               </button>
               <button
-                onClick={() => handleNavClick("pricing")}
-                className="font-heading font-medium py-2 text-white hover:text-white/80 transition-all text-left"
+                onClick={() => handleNavClick("how-it-works")}
+                className="font-heading font-medium py-2 hover:text-primary transition-all text-left"
               >
-                Preise
+                Wie es funktioniert
               </button>
               <button
                 onClick={() => handleNavClick("about")}
-                className="font-heading font-medium py-2 text-white hover:text-white/80 transition-all text-left"
+                className="font-heading font-medium py-2 hover:text-primary transition-all text-left"
               >
                 Über uns
               </button>
               <button
                 onClick={() => handleNavClick("contact")}
-                className="font-heading font-medium py-2 text-white hover:text-white/80 transition-all text-left"
+                className="font-heading font-medium py-2 hover:text-primary transition-all text-left"
               >
                 Kontakt
               </button>

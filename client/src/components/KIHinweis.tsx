@@ -7,7 +7,7 @@ export default function KIHinweis() {
         <div className="bg-white rounded-xl p-8 shadow-md border border-primary/10 max-w-4xl mx-auto">
           <div className="flex flex-col md:flex-row items-start gap-6">
             <div className="flex-shrink-0 w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary text-3xl">
-              
+              💡
             </div>
             <div>
               <h3 className="text-xl md:text-2xl font-heading font-bold text-gray-800 mb-3">Hinweis zur KI-Nutzung</h3>

@@ -3,21 +3,14 @@ import React from "react";
 
 export default function Footer() {
   return (
-    <footer className="py-12 px-6 bg-gradient-to-r from-pink-500 to-red-500 text-white">
+    <footer className="py-12 px-6 bg-gradient-to-r from-primary to-purple-500 text-white">
       <div className="container mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
           <div>
             <div className="flex items-center mb-6">
-              <img 
-                src="/attached_assets/image_1757347779072.png" 
-                alt="KI Consulting Logo" 
-                className="w-10 h-10 rounded-full mr-3 object-cover border-2 border-white/20"
-                onError={(e) => {
-                  console.error('Logo failed to load in footer');
-                  // Fallback to text badge if image fails
-                  e.currentTarget.outerHTML = `<div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-white mr-3"><span class="text-xs font-bold">KI</span></div>`;
-                }}
-              />
+              <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-white mr-3">
+                <span className="text-xs font-bold">KI</span>
+              </div>
               <h3 className="text-xl font-heading font-bold">
                 <span className="text-white">Zoë's</span> KI Toolbox
               </h3>

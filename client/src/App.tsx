@@ -8,7 +8,6 @@ import Home from "@/pages/Home";
 import ChatbotPage from "@/pages/ChatbotPage";
 import ChatbotDemo1 from "@/pages/ChatbotDemo1";
 import ChatbotDemo2 from "@/pages/ChatbotDemo2";
-import Blog from "@/pages/Blog";
 import { useEffect } from 'react';
 import '@n8n/chat/style.css';
 import { createChat } from '@n8n/chat';
@@ -17,7 +16,6 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
-      <Route path="/blog" component={Blog} />
       <Route path="/chatbot" component={ChatbotPage} />
       <Route path="/chatbot-demo-1" component={ChatbotDemo1} />
       <Route path="/chatbot-demo-2" component={ChatbotDemo2} />
@@ -38,7 +36,7 @@ const App = () => {
       ],
       i18n: {
         de: {
-          title: "Zoë's Chatbot",
+          title: "Zoë´s Chatbot",
           subtitle: "24/7 für Dich am Start",
           footer: 'Schön dass du da bist!',
           getStarted: 'Frag mich was!',

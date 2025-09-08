@@ -4,19 +4,19 @@
 @tailwind utilities;
 
 :root {
-  --chat--color-primary: #e74266;
-  --chat--color-primary-shade-50: #db4061;
-  --chat--color-primary-shade-100: #cf3e5c;
-  --chat--color-secondary: #d4af37;
-  --chat--color-secondary-shade-50: #f4d03f;
+  --chat--color-primary: #404040;
+  --chat--color-primary-shade-50: #404040;
+  --chat--color-primary-shade-100: #777980;
+  --chat--color-secondary: #d898c2;
+  --chat--color-secondary-shade-50: #d898c2;
   --chat--color-white: #ffffff;
-  --chat--color-light: #f5f5f5;
-  --chat--color-light-shade-50: #f5f5f5;
-  --chat--color-light-shade-100: #f0f0f0;
-  --chat--color-medium: #d4af37;
-  --chat--color-dark: #e74266;
-  --chat--color-disabled: #6b7280;
-  --chat--color-typing: #d4af37;
+  --chat--color-light: #F3E8FA;
+  --chat--color-light-shade-50: #F3E8FA;
+  --chat--color-light-shade-100: #ECD5F6;
+  --chat--color-medium: #e1a4b8;
+  --chat--color-dark: #86245d;
+  --chat--color-disabled: #404040;
+  --chat--color-typing: #404040;
 
   --chat--spacing: 1rem;
   --chat--border-radius: 0.25rem;
@@ -55,34 +55,4 @@
   --chat--toggle--active--background: var(--chat--color-primary-shade-100);
   --chat--toggle--color: var(--chat--color-white);
   --chat--toggle--size: 64px;
-}
-
-/* Custom Scrollbar */
-* {
-  scrollbar-width: thin;
-  scrollbar-color: #d4af37 #2c1810;
-}
-
-*::-webkit-scrollbar {
-  width: 8px;
-}
-
-*::-webkit-scrollbar-track {
-  background: #2c1810;
-  border-radius: 4px;
-}
-
-*::-webkit-scrollbar-thumb {
-  background: #d4af37;
-  border-radius: 4px;
-}
-
-*::-webkit-scrollbar-thumb:hover {
-  background: #f4d03f;
-}
-
-/* Global light theme styling */
-body {
-  background-color: #ffffff;
-  color: #2c1810;
 }

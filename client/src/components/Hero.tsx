@@ -1,138 +1,107 @@
-
 import WaveShape from "./WaveShape";
-import AnimatedBubbles from "./AnimatedBubbles";
 
 export default function Hero() {
   return (
-    <section className="pt-32 pb-20 md:pt-40 md:pb-32 px-6 relative bg-gradient-to-br from-pink-200 via-pink-300 to-red-300 text-gray-800 overflow-hidden">
+    <section className="pt-32 pb-20 md:pt-40 md:pb-32 px-6 relative bg-gradient-to-r from-primary to-purple-500 text-white overflow-hidden">
       <div className="container mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="z-10">
-            <div className="flex items-center mb-6">
-              <img 
-                src="/attached_assets/image_1757347779072.png" 
-                alt="Zoë's KI Toolbox Logo" 
-                className="w-16 h-16 rounded-full mr-4 object-cover border-2 border-white/30 shadow-lg"
-                onError={(e) => {
-                  console.error('Logo failed to load in hero');
-                  e.currentTarget.style.display = 'none';
-                }}
-              />
-            </div>
-            
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold leading-tight mb-6">
-              Smarte KI, menschlich gedacht
+            <h1 className="text-4xl md:text-5xl font-heading font-bold leading-tight mb-4">
+              Willkommen bei Zoë's KI Toolbox
             </h1>
-            
-            <h2 className="text-xl md:text-2xl lg:text-3xl font-heading mb-6 opacity-90">
-              für sicheren Kundensupport, der wirklich hilft
+            <h2 className="text-2xl md:text-3xl font-heading opacity-90 mb-4">
+              Clever. Charmant. Chatbot.
             </h2>
-            
-            <p className="text-lg md:text-xl opacity-90 mb-8 leading-relaxed">
-              Ohne Technik-Wirrwarr. DSGVO-konform. Direkt startklar.
+            <p className="text-lg md:text-xl opacity-90 mb-8">
+              Dein individueller 24/7 KI-Bot wartet schon!
             </p>
-            
-            <div className="flex flex-col sm:flex-row gap-4 mb-8">
+            <div className="flex flex-col sm:flex-row gap-4">
               <button
                 onClick={() => {
                   const element = document.getElementById("contact");
                   if (element) {
                     const offset = 80;
                     const elementPosition = element.getBoundingClientRect().top;
-                    const offsetPosition = elementPosition + window.pageYOffset - offset;
+                    const offsetPosition =
+                      elementPosition + window.pageYOffset - offset;
+
                     window.scrollTo({
                       top: offsetPosition,
                       behavior: "smooth",
                     });
                   }
                 }}
-                className="bg-gradient-to-r from-pink-500 to-red-500 text-white py-4 px-8 rounded-full font-heading font-bold text-lg shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 focus:ring-4 focus:ring-pink-500/50 focus:outline-none"
-                aria-label="Jetzt kostenlos ausprobieren - Kontakt aufnehmen"
+                className="bg-gradient-to-r from-primary to-secondary text-white py-3 px-8 rounded-full font-heading font-bold shadow-lg shadow-primary/30 hover:shadow-xl hover:shadow-primary/40 hover:-translate-y-1 transition-all duration-300 inline-flex items-center justify-center"
               >
-                Jetzt ausprobieren
+                Kontakt aufnehmen →
               </button>
-              
               <button
                 onClick={() => {
-                  const element = document.getElementById("contact");
+                  const element = document.getElementById("how-it-works");
                   if (element) {
                     const offset = 80;
                     const elementPosition = element.getBoundingClientRect().top;
-                    const offsetPosition = elementPosition + window.pageYOffset - offset;
+                    const offsetPosition =
+                      elementPosition + window.pageYOffset - offset;
+
                     window.scrollTo({
                       top: offsetPosition,
                       behavior: "smooth",
                     });
                   }
                 }}
-                className="bg-transparent border-2 border-gray-800 text-gray-800 py-4 px-8 rounded-full font-heading font-bold text-lg hover:bg-gray-800 hover:text-white transition-all duration-300 focus:ring-4 focus:ring-gray-800/50 focus:outline-none"
-                aria-label="Persönliches Gespräch vereinbaren"
+                className="bg-white/20 backdrop-blur-sm text-white py-3 px-8 rounded-full font-heading font-bold inline-block text-center hover:bg-white/30 transition-all"
               >
-                Persönliches Gespräch buchen
+                Mehr erfahren
               </button>
-            </div>
-            
-            <div className="flex flex-wrap items-center gap-4 text-sm opacity-80">
-              <span className="flex items-center">
-                <div className="w-2 h-2 rounded-full bg-green-400 mr-2"></div>
-                100% DSGVO-konform
-              </span>
-              <span className="flex items-center">
-                <div className="w-2 h-2 rounded-full bg-green-400 mr-2"></div>
-                Hosting in der EU
-              </span>
-              <span className="flex items-center">
-                <div className="w-2 h-2 rounded-full bg-green-400 mr-2"></div>
-                Persönliche Begleitung
-              </span>
             </div>
           </div>
-          
           <div className="relative z-10">
-            <div className="bg-white/10 backdrop-blur-md rounded-2xl shadow-xl p-8 border border-white/20">
-              <h3 className="font-heading font-bold text-2xl mb-6">
-                Ihre Vorteile auf einen Blick:
+            <div className="bg-white/10 backdrop-blur-md rounded-2xl shadow-xl p-6 border border-white/20">
+              <h3 className="font-heading font-bold text-2xl mb-4">
+                Wir bieten Dir:
               </h3>
-              <ul className="space-y-4">
-                <li className="flex items-start">
-                  <div className="w-6 h-6 rounded-full bg-green-400 flex-shrink-0 flex items-center justify-center mr-4 mt-1">
-                    <span className="text-white text-sm font-bold">✓</span>
-                  </div>
-                  <div>
-                    <strong className="block">Sofort einsatzbereit</strong>
-                    <span className="opacity-90">Antwortet rund um die Uhr auf häufige Fragen</span>
-                  </div>
+              <ul className="space-y-3">
+                <li className="flex items-center">
+                  <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
+                  <span>
+                    Schulungen & Workshops: wie spare ich Zeit mit KI in meinem Business
+                  </span>
                 </li>
-                <li className="flex items-start">
-                  <div className="w-6 h-6 rounded-full bg-green-400 flex-shrink-0 flex items-center justify-center mr-4 mt-1">
-                    <span className="text-white text-sm font-bold">✓</span>
-                  </div>
-                  <div>
-                    <strong className="block">Ihr Team wird entlastet</strong>
-                    <span className="opacity-90">Routine-Anfragen laufen automatisch ab</span>
-                  </div>
+                <li className="flex items-center">
+                  <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
+                  <span>Flexible KI‑Modelle: ChatGPT oder deine firmeneigene Lösung – du entscheidest. </span>
                 </li>
-                <li className="flex items-start">
-                  <div className="w-6 h-6 rounded-full bg-green-400 flex-shrink-0 flex items-center justify-center mr-4 mt-1">
-                    <span className="text-white text-sm font-bold">✓</span>
-                  </div>
-                  <div>
-                    <strong className="block">Sicher und vertrauensvoll</strong>
-                    <span className="opacity-90">DSGVO-konform mit transparentem Datenschutz</span>
-                  </div>
+                <li className="flex items-center">
+                  <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
+                  <span>
+                    Automatisierte intelligente Workflows: Spare Zeit und Kosten bei wiederkehrenden Anfragen
+                  </span>
+                </li>
+                <li className="flex items-center">
+                  <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
+                    <span>
+                      Präzise automatisierte Antworten: Vektor‑Datenbanken für kontextgenaue Ergebnisse.</span>
+                </li>
+                <li className="flex items-center">
+                  <div className="w-3 h-3 rounded-full bg-white mr-3"></div>
+                  <span>Fokus auf Datenschutz & voller Kostenkontrolle</span>
                 </li>
               </ul>
+              <div className="mt-6 pt-4 border-t border-white/20">
+                <p className="font-medium">
+                  Sag uns, was du brauchst – wir bauen's leicht & schön
+                </p>
+              </div>
             </div>
           </div>
         </div>
       </div>
 
-      {/* Animated Bubbles */}
-      <AnimatedBubbles />
-      
       {/* Decorative elements */}
-      <div className="absolute top-20 right-10 w-20 h-20 rounded-full bg-pink-400/20 animate-pulse"></div>
-      <div className="absolute bottom-40 left-10 w-12 h-12 rounded-full bg-pink-400/20 animate-pulse"></div>
+      <div className="absolute top-20 right-10 w-20 h-20 rounded-full bg-white/15 animate-bounce duration-[3000ms]"></div>
+      <div className="absolute bottom-40 left-10 w-12 h-12 rounded-full bg-white/15 animate-bounce duration-[3000ms] delay-1000"></div>
+      <div className="absolute top-40 left-20 w-8 h-8 rounded-full bg-white/15 animate-bounce duration-[3000ms] delay-500"></div>
 
       {/* Wave divider */}
       <WaveShape />

@@ -1,14 +1,11 @@
 import Header from "@/components/Header";
-import Hero from "../components/Hero";
-import Features from "../components/Features";
+import Hero from "@/components/Hero";
+import Features from "@/components/Features";
 import KIHinweis from "@/components/KIHinweis";
-import HowItWorks from "../components/HowItWorks";
-import Pricing from "../components/Pricing";
-import Trust from "../components/Trust";
-import FAQ from "../components/FAQ";
-import About from "../components/About";
-import FooterCTA from "../components/FooterCTA";
-import Contact from "../components/Contact";
+import HowItWorks from "@/components/HowItWorks";
+import About from "@/components/About";
+import Testimonials from "@/components/Testimonials";
+import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import Imprint from "@/components/Imprint";
 import Datenschutz from "@/components/Datenschutz";
@@ -25,14 +22,12 @@ export default function Home() {
       />
       <main className="flex-grow">
         <Hero />
-      <Features />
-      <HowItWorks />
-      <Pricing />
-      <Trust />
-      <FAQ />
-      <About />
-      <FooterCTA />
-      <Contact />
+        <Features />
+        <KIHinweis />
+        <HowItWorks />
+        <About />
+        <Testimonials />
+        <Contact />
         <div id="imprint-modal" style={{ display: 'none' }}>
           <Imprint />
         </div>
