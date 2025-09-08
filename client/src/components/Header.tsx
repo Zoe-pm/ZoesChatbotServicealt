@@ -37,7 +37,7 @@ export default function Header({
 
   return (
     <header
-      className={`w-full py-4 px-6 bg-gradient-to-r from-pink-400/95 via-purple-500/95 to-indigo-600/95 backdrop-blur-md fixed top-0 z-50 transition-all duration-300 ${
+      className={`w-full py-4 px-6 bg-gradient-to-r from-pink-400/95 via-pink-500/95 to-red-500/95 backdrop-blur-md fixed top-0 z-50 transition-all duration-300 ${
         isScrolled ? "shadow-md" : "shadow-sm"
       }`}
     >

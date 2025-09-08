@@ -4,9 +4,9 @@
 @tailwind utilities;
 
 :root {
-  --chat--color-primary: #2c1810;
-  --chat--color-primary-shade-50: #3d251a;
-  --chat--color-primary-shade-100: #4a2c1a;
+  --chat--color-primary: #e74266;
+  --chat--color-primary-shade-50: #db4061;
+  --chat--color-primary-shade-100: #cf3e5c;
   --chat--color-secondary: #d4af37;
   --chat--color-secondary-shade-50: #f4d03f;
   --chat--color-white: #ffffff;
@@ -14,7 +14,7 @@
   --chat--color-light-shade-50: #f5f5f5;
   --chat--color-light-shade-100: #f0f0f0;
   --chat--color-medium: #d4af37;
-  --chat--color-dark: #2c1810;
+  --chat--color-dark: #e74266;
   --chat--color-disabled: #6b7280;
   --chat--color-typing: #d4af37;
 
@@ -81,8 +81,8 @@
   background: #f4d03f;
 }
 
-/* Global dark theme styling */
+/* Global light theme styling */
 body {
-  background-color: #2c1810;
-  color: #f5f5f5;
+  background-color: #ffffff;
+  color: #2c1810;
 }

@@ -1,9 +1,10 @@
 
 import WaveShape from "./WaveShape";
+import AnimatedBubbles from "./AnimatedBubbles";
 
 export default function Hero() {
   return (
-    <section className="pt-32 pb-20 md:pt-40 md:pb-32 px-6 relative bg-gradient-to-br from-pink-400 via-purple-500 to-indigo-600 text-white overflow-hidden">
+    <section className="pt-32 pb-20 md:pt-40 md:pb-32 px-6 relative bg-gradient-to-br from-pink-200 via-pink-300 to-red-300 text-gray-800 overflow-hidden">
       <div className="container mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="z-10">
@@ -45,7 +46,7 @@ export default function Hero() {
                     });
                   }
                 }}
-                className="bg-white text-purple-600 py-4 px-8 rounded-full font-heading font-bold text-lg shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 focus:ring-4 focus:ring-white/50 focus:outline-none"
+                className="bg-gradient-to-r from-pink-500 to-red-500 text-white py-4 px-8 rounded-full font-heading font-bold text-lg shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 focus:ring-4 focus:ring-pink-500/50 focus:outline-none"
                 aria-label="Jetzt kostenlos ausprobieren - Kontakt aufnehmen"
               >
                 Jetzt ausprobieren
@@ -64,7 +65,7 @@ export default function Hero() {
                     });
                   }
                 }}
-                className="bg-transparent border-2 border-white text-white py-4 px-8 rounded-full font-heading font-bold text-lg hover:bg-white hover:text-purple-600 transition-all duration-300 focus:ring-4 focus:ring-white/50 focus:outline-none"
+                className="bg-transparent border-2 border-gray-800 text-gray-800 py-4 px-8 rounded-full font-heading font-bold text-lg hover:bg-gray-800 hover:text-white transition-all duration-300 focus:ring-4 focus:ring-gray-800/50 focus:outline-none"
                 aria-label="Persönliches Gespräch vereinbaren"
               >
                 Persönliches Gespräch buchen
@@ -126,9 +127,12 @@ export default function Hero() {
         </div>
       </div>
 
+      {/* Animated Bubbles */}
+      <AnimatedBubbles />
+      
       {/* Decorative elements */}
-      <div className="absolute top-20 right-10 w-20 h-20 rounded-full bg-white/10 animate-pulse"></div>
-      <div className="absolute bottom-40 left-10 w-12 h-12 rounded-full bg-white/10 animate-pulse"></div>
+      <div className="absolute top-20 right-10 w-20 h-20 rounded-full bg-pink-400/20 animate-pulse"></div>
+      <div className="absolute bottom-40 left-10 w-12 h-12 rounded-full bg-pink-400/20 animate-pulse"></div>
 
       {/* Wave divider */}
       <WaveShape />
