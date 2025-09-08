@@ -12,7 +12,7 @@ export default {
       },
       colors: {
         primary: "#264653",
-        secondary: "#2A9D8F",
+        secondary: "#2A9D8F", 
         accent: "#E76F51",
         gray: {
           50: "#F8F7F8",
@@ -35,11 +35,6 @@ export default {
         popover: {
           DEFAULT: "hsl(var(--popover))",
           foreground: "hsl(var(--popover-foreground))",
-        },
-        
-        secondary: {
-          DEFAULT: "hsl(var(--secondary))",
-          foreground: "hsl(var(--secondary-foreground))",
         },
         muted: {
           DEFAULT: "hsl(var(--muted))",

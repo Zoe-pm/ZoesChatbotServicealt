@@ -134,21 +134,21 @@ export default function About() {
                   </h3>
                   <ul className="space-y-3 text-left">
                     <li className="flex items-start">
-                      <span className="text-pink-500 mr-2">•</span>
+                      <span className="text-secondary mr-2">•</span>
                       <span className="text-gray-700">
                         Selbstständige & Coaches, die mehr Zeit für ihre
                         Kund:innen wollen
                       </span>
                     </li>
                     <li className="flex items-start">
-                      <span className="text-pink-500 mr-2">•</span>
+                      <span className="text-secondary mr-2">•</span>
                       <span className="text-gray-700">
                         KMU, die interne Abläufe automatisieren oder automatisch
                         Leads generieren wollen
                       </span>
                     </li>
                     <li className="flex items-start">
-                      <span className="text-pink-500 mr-2">•</span>
+                      <span className="text-secondary mr-2">•</span>
                       <span className="text-gray-700">
                         Kreative, Dienstleisterinnen & alle, die smart wachsen
                         wollen – mit einem charmanten Chatbot oder workflows an ihrer Seite
