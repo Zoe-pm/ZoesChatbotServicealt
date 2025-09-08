@@ -63,6 +63,26 @@ export default function Hero() {
       
       {/* Wave divider */}
       <WaveShape />
+
+      {/* Trust indicators */}
+      <div className="absolute bottom-24 left-1/2 transform -translate-x-1/2 z-10">
+        <div className="bg-white/95 backdrop-blur-sm rounded-lg px-6 py-3 shadow-lg border border-gray-200">
+          <div className="flex items-center justify-center space-x-6 text-sm text-gray-600">
+            <div className="flex items-center">
+              <span className="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
+              DSGVO in der EU
+            </div>
+            <div className="flex items-center">
+              <span className="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
+              Keine Abo-Falle
+            </div>
+            <div className="flex items-center">
+              <span className="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
+              Persönlicher Setup-Service
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
   );
 }
