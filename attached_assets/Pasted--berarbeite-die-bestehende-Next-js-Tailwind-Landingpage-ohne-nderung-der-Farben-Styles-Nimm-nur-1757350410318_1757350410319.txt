@@ -1,0 +1,149 @@
+Überarbeite die bestehende Next.js + Tailwind Landingpage ohne Änderung der Farben/Styles.
+Nimm nur folgende Anpassungen vor:
+
+A. Barrierefreiheit (global)
+
+Setze Landmark-Regionen: <header>, <nav>, <main>, <footer>, aria-labels wo nötig.
+
+Ganz oben hinzufügen: Skip-Link <a href="#main" class="sr-only focus:not-sr-only">Zum Inhalt springen</a>.
+
+Überschriften-Hierarchie: genau eine H1 im Hero, darunter H2/H3.
+
+Fokus sichtbar: focus:outline-none focus:ring-2 focus:ring-offset-2.
+
+Links/Buttons mit aussagekräftigem Text (kein „Mehr“).
+
+Alt-Texte für alle Bilder (siehe Platzhalter unten).
+
+Formulare (falls vorhanden): verbundene <label>, Fehlerhinweise textlich, aria-invalid bei Fehlern.
+
+Tabellen/Listen semantisch korrekt; keine Inhalte nur per Farbe vermitteln.
+
+B. Inhaltsstruktur (wenig Scroll, Produktfokus)
+1) Hero (Above the fold)
+
+H1: „Smarte KI, menschlich gedacht – für sicheren Kundensupport, der wirklich hilft.“
+
+Unterzeile: „Ohne Technik-Wirrwarr. DSGVO-konform. Direkt startklar.“
+
+CTAs:
+
+Primär: „Jetzt ausprobieren“ → scrollt zu „Produkte“
+
+Sekundär: „Persönliches Gespräch buchen“ → mailto / tel (siehe Footer)
+
+Bild-Platzhalter: rechts/unter der Headline ein statisches Mockup (kein Icon-Set).
+
+Datei: /client/public/images/hero.jpg
+
+alt="Illustration: Kundin testet digitalen Assistenten am Laptop"
+
+2) Produkte (direkt nach dem Hero, ohne Icons, mit Bildern)
+
+Kurze Nutzen-Sätze, maximal 2 Zeilen pro Produkt. Vier Karten mit Bild links/oben, Text rechts/unten.
+
+ChatBot
+Nutzen: „Beantwortet häufige Fragen sofort – freundlich, zuverlässig, 24/7. Entlastet Ihr Team spürbar.“
+Bild: /client/public/images/product-chatbot.jpg
+alt: "Chat-Dialog am Bildschirm – automatisierte Antwort"
+
+VoiceBot
+Nutzen: „Nimmt Anrufe entgegen, gibt verlässliche Auskünfte und übergibt bei Bedarf an Ihr Team.“
+Bild: /client/public/images/product-voicebot.jpg
+alt: "Telefonie-Interface – automatisierter Sprachassistent"
+
+Avatar
+Nutzen: „Begrüßt Website-Besucher:innen persönlich – starker erster Eindruck, höhere Interaktion.“
+Bild: /client/public/images/product-avatar.jpg
+alt: "Webseite mit Video-Avatar – persönliche Begrüßung"
+
+WissensBot
+Nutzen: „Macht internes firmeneigenes Wissen sofort nutzbar – schnellere Einarbeitung, weniger Rückfragen, konsistente Antworten.“
+Bild: /client/public/images/product-knowledge.jpg
+alt: "Dokumentenübersicht – Wissen wird durchsucht und beantwortet"
+
+Unterhalb der vier Karten: knapper Satz „In 15 Minuten startklar – wir richten alles für Sie ein.“
+CTA: „Kurzgespräch starten“ (verlinkt zu Kontakt unten).
+
+3) Warum das zählt (verdichtet, 3 kurze Blöcke, ohne Icons)
+
+Sicherheit & Vertrauen: „100 % DSGVO-konform. Datenverarbeitung in der EU. Transparent & nachvollziehbar.“
+
+Zeit & Qualität: „Routinefragen laufen automatisch; Ihr Team fokussiert Kundenfälle mit Mehrwert.“
+
+Einfacher Start: „Kein IT-Aufwand: Wir übernehmen Einrichtung, Test und Übergabe.“
+
+4) So starten Sie (3 Schritte, kurz)
+
+Kurzgespräch (15 Min) – Ziele & Use-Cases klären.
+
+Einrichtung – Systeme & Wissen verbinden; Sie testen im Playground.
+
+Live – Feinschliff, Freigabe, laufende Betreuung.
+
+5) VoiceBot-Demo (Seitenende, vor Footer)
+
+Binde unten eine Demo ein (Platzhalter-Komponente oder Iframe).
+
+Container „VoiceBot ausprobieren“
+
+Platzhalter-Code: <div id="voicebot-embed" aria-label="VoiceBot Demo"></div>
+
+Script-Kommentar: // TODO: Provider-Snippet hier einfügen (z. B. VAPI/ElevenLabs/Tavus); Tastatursteuerung aktiv halten; Play/Stop mit klaren Buttons und ARIA-Labels
+
+C. Bilder & Upload-Ordner
+
+Lege folgenden Ordner an: /client/public/images/
+
+Lade dort hoch (Dateinamen exakt so):
+
+logo.svg (Logo) – alt="logo_zoe_ki.png"
+
+hero.jpg
+
+product-chatbot.jpg
+
+product-voicebot.jpg
+
+product-avatar.jpg
+
+product-knowledge.jpg
+
+Verwende <Image>/<img> mit Breiten/Höhen-Attributen und den oben genannten Alt-Texten.
+
+D. Footer (inkl. Barrierefreiheit & Kontakt)
+
+Spalten: Kontakt, Rechtliches, Barrierefreiheit
+
+Kontakt:
+
+E-Mail: mailto:zoehagenkiconsulting@pm.me (Linktext: „Schreib mir“)
+
+Telefon: tel:+4916098627730 (Linktext: „oder einfach anrufen“)
+
+Vorschläge professioneller:
+
+Kontaktformular (Barrierefrei: Labels, Pflichtfeld-Hinweise)
+
+Terminbuchung (Kalenderlink, z. B. /termin), klarer Button „15-Min-Kennenlerntermin“
+
+
+Rechtliches: Links auf vorhandene Seiten in Replit: Datenschutz, Impressum.
+
+Barrierefreiheit (im Footer integrieren):
+
+Link: „Barrierefreiheit & Feedback“ → kurze Seite /barrierefreiheit (Ziel, bekannte Einschränkungen, Kontakt für Barrieren: gleiche E-Mail + Telefon)
+
+Tastatur-Hinweis: „Diese Seite ist mit der Tastatur nutzbar (Tab/Shift+Tab).“
+
+Kontrast-Hinweis: „Kontraste nach WCAG AA sichergestellt.“
+
+PDF-Hinweis (falls PDFs): „PDFs sind barrierearm. Auf Wunsch stellen wir Inhalte in HTML bereit.“
+
+E. Entfernen / Straffen
+
+Entferne  alle Emoji-/Stock-Icon-Reihen.
+
+Kürze lange Absätze auf max. 2–3 Sätze.
+
+Ersetze diffuse Claims durch konkreten Nutzen (wie oben).
