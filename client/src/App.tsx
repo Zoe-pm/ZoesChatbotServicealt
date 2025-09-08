@@ -1,7 +1,7 @@
 
-import React, { useState } from "react";
+import { useState } from "react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { Switch, Route } from "wouter";
 import { Toaster } from "@/components/ui/toaster";
 
 import Header from "./components/Header";
@@ -18,29 +18,28 @@ function App() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <Router>
-        <div className="min-h-screen bg-white">
-          {/* Skip link for accessibility */}
-          <a 
-            href="#main" 
-            className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-primary text-white px-4 py-2 rounded focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary z-50"
-          >
-            Zum Inhalt springen
-          </a>
-          
-          <Header
-            isMobileMenuOpen={isMobileMenuOpen}
-            setIsMobileMenuOpen={setIsMobileMenuOpen}
-          />
-          
-          <main id="main">
-            <Routes>
-              <Route path="/" element={<Home />} />
-              <Route path="/datenschutz" element={<Datenschutz />} />
-              <Route path="/impressum" element={<Imprint />} />
-              <Route path="*" element={<NotFound />} />
-            </Routes>
-          </main>
+      <div className="min-h-screen bg-white">
+        {/* Skip link for accessibility */}
+        <a 
+          href="#main" 
+          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-primary text-white px-4 py-2 rounded focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary z-50"
+        >
+          Zum Inhalt springen
+        </a>
+        
+        <Header
+          isMobileMenuOpen={isMobileMenuOpen}
+          setIsMobileMenuOpen={setIsMobileMenuOpen}
+        />
+        
+        <main id="main">
+          <Switch>
+            <Route path="/" component={Home} />
+            <Route path="/datenschutz" component={Datenschutz} />
+            <Route path="/impressum" component={Imprint} />
+            <Route component={NotFound} />
+          </Switch>
+        </main>
 
           <Toaster />
 
@@ -95,8 +94,7 @@ function App() {
               <Imprint />
             </div>
           </div>
-        </div>
-      </Router>
+      </div>
     </QueryClientProvider>
   );
 }
