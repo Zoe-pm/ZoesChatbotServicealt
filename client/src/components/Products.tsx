@@ -41,7 +41,7 @@ export default function Products() {
   };
 
   return (
-    <section id="produkte" className="py-16 md:py-24 px-6 bg-white">
+    <section id="produkte" className="py-16 md:py-24 px-6 bg-gradient-to-br from-primary/5 to-purple-500/10 relative overflow-hidden">
       <div className="container mx-auto">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-gray-800 mb-4">
@@ -51,7 +51,7 @@ export default function Products() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
           {products.map((product, index) => (
-            <div key={index} className="bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden hover:shadow-xl transition-shadow">
+            <div key={index} className="bg-white rounded-xl shadow-xl hover:shadow-2xl border border-gray-100 overflow-hidden transition-all duration-300 hover:-translate-y-1">
               <div className="md:flex">
                 <div className="md:w-1/3">
                   <img

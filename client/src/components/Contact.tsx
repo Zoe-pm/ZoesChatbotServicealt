@@ -1,4 +1,3 @@
-
 import React, { useState } from "react";
 
 export default function Contact() {
@@ -12,34 +11,34 @@ export default function Contact() {
 
   const validateForm = () => {
     const newErrors: Record<string, string> = {};
-    
+
     if (!formData.name.trim()) {
       newErrors.name = "Name ist erforderlich";
     }
-    
+
     if (!formData.email.trim()) {
       newErrors.email = "E-Mail ist erforderlich";
     } else if (!/\S+@\S+\.\S+/.test(formData.email)) {
       newErrors.email = "Bitte geben Sie eine gültige E-Mail-Adresse ein";
     }
-    
+
     if (!formData.message.trim()) {
       newErrors.message = "Nachricht ist erforderlich";
     }
-    
+
     setErrors(newErrors);
     return Object.keys(newErrors).length === 0;
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    
+
     if (!validateForm()) {
       return;
     }
 
     setIsSubmitting(true);
-    
+
     try {
       const response = await fetch("/api/contact", {
         method: "POST",
@@ -67,7 +66,7 @@ export default function Contact() {
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
-    
+
     // Clear error when user starts typing
     if (errors[name]) {
       setErrors(prev => ({ ...prev, [name]: "" }));
@@ -205,7 +204,7 @@ export default function Contact() {
               >
                 {isSubmitting ? "Wird gesendet..." : "Nachricht senden"}
               </button>
-              
+
               <p className="text-sm text-gray-500 mt-4">
                 <span className="text-red-500">*</span> Pflichtfelder
               </p>

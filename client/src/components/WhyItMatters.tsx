@@ -1,3 +1,4 @@
+import React from 'react';
 
 export default function WhyItMatters() {
   const reasons = [
@@ -16,8 +17,12 @@ export default function WhyItMatters() {
   ];
 
   return (
-    <section id="warum" className="py-16 md:py-24 px-6 bg-gray-50">
-      <div className="container mx-auto">
+    <section id="warum" className="py-20 md:py-32 px-6 bg-white relative overflow-hidden">
+      {/* Background decoration */}
+      <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-bl from-primary/10 to-transparent rounded-full -translate-y-48 translate-x-48"></div>
+      <div className="absolute bottom-0 left-0 w-80 h-80 bg-gradient-to-tr from-purple-500/10 to-transparent rounded-full translate-y-40 -translate-x-40"></div>
+
+      <div className="container mx-auto relative z-10">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-gray-800 mb-4">
             Warum das zählt
@@ -26,7 +31,7 @@ export default function WhyItMatters() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {reasons.map((reason, index) => (
-            <div key={index} className="bg-white rounded-xl p-8 shadow-lg border border-gray-100 text-center hover:shadow-xl transition-shadow">
+            <div key={index} className="bg-white rounded-xl p-8 shadow-xl border border-gray-100 text-center hover:shadow-2xl transition-shadow duration-300 ease-in-out">
               <h3 className="text-xl font-heading font-bold text-gray-800 mb-4">
                 {reason.title}
               </h3>
