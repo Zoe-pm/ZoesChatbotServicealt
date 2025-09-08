@@ -63,38 +63,32 @@ export default function Header({
           {/* Navigation */}
           <nav className="hidden md:flex items-center space-x-6">
             <button
-              onClick={() => window.location.href = "/"}
-              className="font-heading font-medium text-white hover:text-white/80 transition-all"
+              onClick={() => handleNavClick("features")}
+              className="font-heading font-medium text-white hover:text-white/80 transition-all focus:outline-none focus:ring-2 focus:ring-white/50 rounded px-2 py-1"
             >
-              Home
-            </button>
-            <button
-              onClick={() => window.location.href = "/blog"}
-              className="font-heading font-medium text-white hover:text-white/80 transition-all"
-            >
-              Blog
+              Vorteile
             </button>
             <button
               onClick={() => handleNavClick("features")}
-              className="font-heading font-medium text-white hover:text-white/80 transition-all"
+              className="font-heading font-medium text-white hover:text-white/80 transition-all focus:outline-none focus:ring-2 focus:ring-white/50 rounded px-2 py-1"
             >
-              Services
+              Lösungen
             </button>
             <button
-              onClick={() => handleNavClick("how-it-works")}
-              className="font-heading font-medium text-white hover:text-white/80 transition-all"
+              onClick={() => handleNavClick("pricing")}
+              className="font-heading font-medium text-white hover:text-white/80 transition-all focus:outline-none focus:ring-2 focus:ring-white/50 rounded px-2 py-1"
             >
-              Wie es funktioniert
+              Preise
             </button>
             <button
               onClick={() => handleNavClick("about")}
-              className="font-heading font-medium text-white hover:text-white/80 transition-all"
+              className="font-heading font-medium text-white hover:text-white/80 transition-all focus:outline-none focus:ring-2 focus:ring-white/50 rounded px-2 py-1"
             >
               Über uns
             </button>
             <button
               onClick={() => handleNavClick("contact")}
-              className="font-heading font-medium text-white hover:text-white/80 transition-all"
+              className="bg-white/20 backdrop-blur-sm text-white py-2 px-6 rounded-full font-heading font-bold hover:bg-white/30 border border-white/20 hover:border-white/40 transition-all focus:outline-none focus:ring-2 focus:ring-white/50"
             >
               Kontakt
             </button>
@@ -118,28 +112,22 @@ export default function Header({
           <div className="md:hidden mt-4 pb-2">
             <div className="flex flex-col space-y-3">
               <button
-                onClick={() => window.location.href = "/"}
+                onClick={() => handleNavClick("features")}
                 className="font-heading font-medium py-2 text-white hover:text-white/80 transition-all text-left"
               >
-                Home
-              </button>
-              <button
-                onClick={() => window.location.href = "/blog"}
-                className="font-heading font-medium py-2 text-white hover:text-white/80 transition-all text-left"
-              >
-                Blog
+                Vorteile
               </button>
               <button
                 onClick={() => handleNavClick("features")}
                 className="font-heading font-medium py-2 text-white hover:text-white/80 transition-all text-left"
               >
-                Services
+                Lösungen
               </button>
               <button
-                onClick={() => handleNavClick("how-it-works")}
+                onClick={() => handleNavClick("pricing")}
                 className="font-heading font-medium py-2 text-white hover:text-white/80 transition-all text-left"
               >
-                Wie es funktioniert
+                Preise
               </button>
               <button
                 onClick={() => handleNavClick("about")}
