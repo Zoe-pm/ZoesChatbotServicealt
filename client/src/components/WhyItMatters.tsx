@@ -4,11 +4,11 @@ export default function WhyItMatters() {
   const reasons = [
     {
       title: "Sicherheit & Vertrauen",
-      description: "100 % DSGVO-konform. Datenverarbeitung in der EU. Transparent & nachvollziehbar."
+      description: "Du bist zu 100 % DSGVO-konform. Datenverarbeitung in der EU. Transparent & nachvollziehbar."
     },
     {
       title: "Zeit & Qualität",
-      description: "Routinefragen laufen automatisch; Ihr Team fokussiert Kundenfälle mit Mehrwert."
+      description: "Routinefragen laufen automatisch; Dein Team fokussiert Kundenfälle mit Mehrwert."
     },
     {
       title: "Einfacher Start",
@@ -17,15 +17,15 @@ export default function WhyItMatters() {
   ];
 
   return (
-    <section id="warum" className="py-20 md:py-32 px-6 bg-[#F8FAFC] relative overflow-hidden">
+    <section id="warum" className="py-20 md:py-32 px-6 bg-[#F5E6D3] relative overflow-hidden">
       {/* Background decoration */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-bl from-[#264653]/10 to-transparent rounded-full -translate-y-48 translate-x-48"></div>
-      <div className="absolute bottom-0 left-0 w-80 h-80 bg-gradient-to-tr from-[#2A9D8F]/10 to-transparent rounded-full translate-y-40 -translate-x-40"></div>
+      <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-bl from-[#E8DABF]/30 to-transparent rounded-full -translate-y-48 translate-x-48"></div>
+      <div className="absolute bottom-0 left-0 w-80 h-80 bg-gradient-to-tr from-[#D4A77B]/30 to-transparent rounded-full translate-y-40 -translate-x-40"></div>
 
       <div className="container mx-auto relative z-10">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-[#1F2937] mb-4">
-            Warum das zählt
+            Warum das für Dich zählt
           </h2>
         </div>
 

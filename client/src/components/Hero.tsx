@@ -22,10 +22,10 @@ export default function Hero() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="z-10">
             <h1 className="text-4xl md:text-5xl font-heading font-bold leading-tight mb-4">
-              Smarte KI, menschlich gedacht – für sicheren Kundensupport, der wirklich hilft.
+              Smarte KI, menschlich gedacht – für deinen sicheren Kundensupport, der wirklich hilft.
             </h1>
             <p className="text-lg md:text-xl opacity-90 mb-8">
-              Ohne Technik-Wirrwarr. DSGVO-konform. Direkt startklar.
+              Ohne Technik-Wirrwarr. DSGVO-konform. Direkt startklar für dich.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <button
@@ -64,21 +64,21 @@ export default function Hero() {
       {/* Wave divider */}
       <WaveShape />
 
-      {/* Trust indicators */}
-      <div className="absolute bottom-24 left-1/2 transform -translate-x-1/2 z-10">
-        <div className="bg-white/95 backdrop-blur-sm rounded-lg px-6 py-3 shadow-lg border border-gray-200">
-          <div className="flex items-center justify-center space-x-6 text-sm text-gray-600">
+      {/* Trust indicators - repositioned to avoid overlap */}
+      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10 w-full max-w-4xl px-6">
+        <div className="bg-gradient-to-r from-[#F5E6D3]/95 to-[#E8D5B7]/95 backdrop-blur-sm rounded-2xl px-8 py-4 shadow-[0_12px_28px_rgba(16,24,40,0.12)] border-2 border-secondary/20">
+          <div className="flex flex-col sm:flex-row items-center justify-center space-y-2 sm:space-y-0 sm:space-x-8 text-sm font-medium text-primary">
             <div className="flex items-center">
-              <span className="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
-              DSGVO in der EU
+              <span className="w-3 h-3 bg-secondary rounded-full mr-3 shadow-sm"></span>
+              <span className="font-semibold">DSGVO in der EU</span>
             </div>
             <div className="flex items-center">
-              <span className="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
-              Keine Abo-Falle
+              <span className="w-3 h-3 bg-secondary rounded-full mr-3 shadow-sm"></span>
+              <span className="font-semibold">Keine Abo-Falle</span>
             </div>
             <div className="flex items-center">
-              <span className="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
-              Persönlicher Setup-Service
+              <span className="w-3 h-3 bg-secondary rounded-full mr-3 shadow-sm"></span>
+              <span className="font-semibold">Persönlicher Setup-Service</span>
             </div>
           </div>
         </div>

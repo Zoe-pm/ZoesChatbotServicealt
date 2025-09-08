@@ -3,12 +3,12 @@ export default function HowToStart() {
     {
       number: "1",
       title: "Kurzgespräch (15 Min)",
-      description: "Ziele & Use-Cases klären."
+      description: "Deine Ziele & Use-Cases klären."
     },
     {
       number: "2",
       title: "Einrichtung",
-      description: "Systeme & Wissen verbinden; Sie testen im Playground."
+      description: "Systeme & Wissen verbinden; Du testest im Playground."
     },
     {
       number: "3",
@@ -18,12 +18,12 @@ export default function HowToStart() {
   ];
 
   return (
-    <section className="py-20 md:py-32 px-6 bg-gray-50 relative">
+    <section id="wie-starten" className="py-16 md:py-24 px-6 bg-[#F5E6D3]">
       <div className="absolute inset-0 bg-gradient-to-r from-[#264653]/5 to-[#2A9D8F]/5"></div>
       <div className="container mx-auto relative z-10">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-gray-800 mb-4">
-            So starten Sie
+            So startest Du
           </h2>
         </div>
 

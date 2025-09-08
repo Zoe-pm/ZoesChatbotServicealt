@@ -2,19 +2,19 @@ export default function Products() {
   const products = [
     {
       name: "ChatBot",
-      description: "Beantwortet häufige Fragen sofort – freundlich, zuverlässig, 24/7. Entlastet Ihr Team spürbar.",
+      description: "Beantwortet häufige Fragen sofort – freundlich, zuverlässig, 24/7. Entlastet dein Team spürbar.",
       image: "/images/product-chatbot.jpg",
       alt: "Moderner Chatbot Interface auf verschiedenen Geräten",
     },
     {
       name: "VoiceBot",
-      description: "Nimmt Anrufe entgegen, gibt verlässliche Auskünfte und übergibt bei Bedarf an Ihr Team.",
+      description: "Nimmt Anrufe entgegen, gibt verlässliche Auskünfte und übergibt bei Bedarf an dein Team.",
       image: "/images/product-voicebot.jpg",
-      alt: "VoiceBot Technologie mit Headset und Sprachvisualisierung",
+      alt: "VoiceBot Technologie mit Headset und Sprachvisualizierung",
     },
     {
       name: "Avatar",
-      description: "Begrüßt Website-Besucher:innen persönlich – starker erster Eindruck, höhere Interaktion.",
+      description: "Begrüßt deine Website-Besucher:innen persönlich – starker erster Eindruck, höhere Interaktion.",
       image: "/images/product-avatar.jpg",
       alt: "Virtueller Avatar auf einer professionellen Website",
     },

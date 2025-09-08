@@ -74,26 +74,27 @@ export default function Contact() {
   };
 
   return (
-    <section id="kontakt" className="py-16 md:py-24 px-6 bg-white">
+    <section id="kontakt" className="py-16 md:py-24 px-6 bg-gradient-to-br from-amber-100 to-yellow-200">
       <div className="container mx-auto max-w-4xl">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-gray-800 mb-4">
-            Kontakt
+            Ich freue mich auf dich!
           </h2>
-          <p className="text-lg text-gray-600">
-            Lassen Sie uns über Ihr Projekt sprechen
+          <p className="text-lg text-gray-600 mb-8">
+            Lass uns gemeinsam deinen KI-Assistenten entwickeln. Kostenloses
+            Erstgespräch, faire Preise, keine Abo-Falle.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           {/* Contact Info */}
-          <div>
+          <div className="bg-white bg-opacity-70 p-8 rounded-lg shadow-lg">
             <h3 className="text-xl font-heading font-bold text-gray-800 mb-6">
-              Sprechen wir direkt
+              Lass uns direkt sprechen
             </h3>
             <div className="space-y-4">
               <div>
-                <p className="text-gray-600 mb-2">E-Mail:</p>
+                <p className="text-gray-700 font-medium mb-2">E-Mail:</p>
                 <a
                   href="mailto:zoehagenkiconsulting@pm.me"
                   className="text-primary hover:text-secondary transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
@@ -102,7 +103,7 @@ export default function Contact() {
                 </a>
               </div>
               <div>
-                <p className="text-gray-600 mb-2">Telefon:</p>
+                <p className="text-gray-700 font-medium mb-2">Telefon:</p>
                 <a
                   href="tel:+4916098627730"
                   className="text-primary hover:text-secondary transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
@@ -111,17 +112,30 @@ export default function Contact() {
                 </a>
               </div>
             </div>
+            <div className="mt-8 pt-8 border-t border-gray-300">
+              <h4 className="text-lg font-heading font-bold text-gray-800 mb-4">Wichtige Hinweise</h4>
+              <ul className="list-disc list-inside text-gray-700 space-y-2">
+                <li>
+                  <span className="font-bold">Datenschutz:</span> Deine Daten werden vertraulich behandelt.
+                  <a href="/datenschutz" className="text-primary hover:underline ml-1">Mehr Infos</a>
+                </li>
+                <li>
+                  <span className="font-bold">DSGVO-Konformität:</span> Wir halten uns strikt an die Datenschutzgrundverordnung.
+                  <a href="/datenschutz" className="text-primary hover:underline ml-1">Mehr Infos</a>
+                </li>
+              </ul>
+            </div>
           </div>
 
           {/* Contact Form */}
-          <div>
+          <div className="bg-white bg-opacity-70 p-8 rounded-lg shadow-lg">
             <form onSubmit={handleSubmit} noValidate>
               <div className="mb-6">
                 <label 
                   htmlFor="name" 
                   className="block text-gray-700 font-medium mb-2"
                 >
-                  Name <span className="text-red-500" aria-label="Pflichtfeld">*</span>
+                  Dein Name <span className="text-red-500" aria-label="Pflichtfeld">*</span>
                 </label>
                 <input
                   type="text"
@@ -132,7 +146,7 @@ export default function Contact() {
                   className={`w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary ${
                     errors.name ? "border-red-500" : "border-gray-300"
                   }`}
-                  placeholder="Ihr Name"
+                  placeholder="Dein Name"
                   aria-invalid={!!errors.name}
                   aria-describedby={errors.name ? "name-error" : undefined}
                 />
@@ -148,7 +162,7 @@ export default function Contact() {
                   htmlFor="email" 
                   className="block text-gray-700 font-medium mb-2"
                 >
-                  E-Mail <span className="text-red-500" aria-label="Pflichtfeld">*</span>
+                  Deine E-Mail <span className="text-red-500" aria-label="Pflichtfeld">*</span>
                 </label>
                 <input
                   type="email"
@@ -159,7 +173,7 @@ export default function Contact() {
                   className={`w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary ${
                     errors.email ? "border-red-500" : "border-gray-300"
                   }`}
-                  placeholder="ihre.email@beispiel.de"
+                  placeholder="deine.email@beispiel.de"
                   aria-invalid={!!errors.email}
                   aria-describedby={errors.email ? "email-error" : undefined}
                 />
@@ -175,7 +189,7 @@ export default function Contact() {
                   htmlFor="message" 
                   className="block text-gray-700 font-medium mb-2"
                 >
-                  Nachricht <span className="text-red-500" aria-label="Pflichtfeld">*</span>
+                  Deine Nachricht <span className="text-red-500" aria-label="Pflichtfeld">*</span>
                 </label>
                 <textarea
                   id="message"
@@ -186,7 +200,7 @@ export default function Contact() {
                   className={`w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary ${
                     errors.message ? "border-red-500" : "border-gray-300"
                   }`}
-                  placeholder="Erzählen Sie uns von Ihrem Projekt..."
+                  placeholder="Erzähl uns von deinem Projekt..."
                   aria-invalid={!!errors.message}
                   aria-describedby={errors.message ? "message-error" : undefined}
                 />

@@ -40,7 +40,7 @@ export default function About() {
   ];
 
   return (
-    <section id="about" className="py-16 md:py-24 px-6 bg-[#F8FAFC]">
+    <section id="about" className="py-16 md:py-24 px-6 bg-[#F5E6D3]">
       <div className="container mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
           <div className="order-2 md:order-1">
@@ -51,14 +51,14 @@ export default function About() {
               Hey du! Schön, dass du da bist. ✨
             </div>
             <p className="text-gray-600 mb-4">
-              Wir sind Zoe´s KI-Toolbox – Beratung für clevere KI-Lösungen mit
-              Persönlichkeit. Wir bauen maßgeschneiderte Chatbots, die dein Team
+              Ich bin Zoe´s KI-Toolbox – deine Beratung für clevere KI-Lösungen mit
+              Persönlichkeit. Ich baue maßgeschneiderte Chatbots, die dein Team
               entlasten, deine Kunden begeistern und dir Zeit sparen – ganz ohne
               Hokuspokus.
             </p>
             <p className="text-gray-600 mb-6">
               Ob Terminbuchung, Kundenservice, interne Prozesse oder einfach
-              smarte Unterstützung rund um die Uhr: Unsere Chatbots sind wie
+              smarte Unterstützung rund um die Uhr: Meine Chatbots sind wie
               kleine digitale Assistentinnen – freundlich, effizient und genau
               auf dich abgestimmt.
             </p>
