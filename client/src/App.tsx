@@ -1,58 +1,104 @@
 
-import { Switch, Route } from "wouter";
-import { QueryClientProvider } from "@tanstack/react-query";
-import { queryClient } from "./lib/queryClient";
+import React, { useState } from "react";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { Toaster } from "@/components/ui/toaster";
-import NotFound from "@/pages/not-found";
-import Home from "@/pages/Home";
-import ChatbotPage from "@/pages/ChatbotPage";
-import ChatbotDemo1 from "@/pages/ChatbotDemo1";
-import ChatbotDemo2 from "@/pages/ChatbotDemo2";
-import { useEffect } from 'react';
-import '@n8n/chat/style.css';
-import { createChat } from '@n8n/chat';
 
-function Router() {
-  return (
-    <Switch>
-      <Route path="/" component={Home} />
-      <Route path="/chatbot" component={ChatbotPage} />
-      <Route path="/chatbot-demo-1" component={ChatbotDemo1} />
-      <Route path="/chatbot-demo-2" component={ChatbotDemo2} />
-      <Route component={NotFound} />
-    </Switch>
-  );
-}
+import Header from "./components/Header";
+import Home from "./pages/Home";
+import NotFound from "./pages/not-found";
+import Datenschutz from "./components/Datenschutz";
+import Imprint from "./components/Imprint";
 
-const App = () => {
-  useEffect(() => {
-    createChat({
-      webhookUrl: 'https://zoebahati.app.n8n.cloud/webhook/fd03b457-76f0-409a-ae7d-e9974b6e807c/chat',
-      target: '#n8n-chat',
-      mode: 'floating',
-      defaultLanguage: 'de',
-      initialMessages: [
-        'Ich beantworte dir Fragen zu uns und unserem Angebot'
-      ],
-      i18n: {
-        de: {
-          title: "Zoë´s Chatbot",
-          subtitle: "24/7 für Dich am Start",
-          footer: 'Schön dass du da bist!',
-          getStarted: 'Frag mich was!',
-          inputPlaceholder: 'Erzähl mir...',
-        }
-      }
-    });
-  }, []);
+// Create a client
+const queryClient = new QueryClient();
+
+function App() {
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   return (
     <QueryClientProvider client={queryClient}>
-      <Router />
-      <div id="n8n-chat" />
-      <Toaster />
+      <Router>
+        <div className="min-h-screen bg-white">
+          {/* Skip link for accessibility */}
+          <a 
+            href="#main" 
+            className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-primary text-white px-4 py-2 rounded focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary z-50"
+          >
+            Zum Inhalt springen
+          </a>
+          
+          <Header
+            isMobileMenuOpen={isMobileMenuOpen}
+            setIsMobileMenuOpen={setIsMobileMenuOpen}
+          />
+          
+          <main id="main">
+            <Routes>
+              <Route path="/" element={<Home />} />
+              <Route path="/datenschutz" element={<Datenschutz />} />
+              <Route path="/impressum" element={<Imprint />} />
+              <Route path="*" element={<NotFound />} />
+            </Routes>
+          </main>
+
+          <Toaster />
+
+          {/* Datenschutz Modal */}
+          <div
+            id="datenschutz-modal"
+            className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden"
+            role="dialog"
+            aria-labelledby="datenschutz-title"
+            aria-modal="true"
+          >
+            <div className="bg-white rounded-lg max-w-4xl max-h-[80vh] overflow-y-auto p-6 m-4">
+              <div className="flex justify-between items-center mb-4">
+                <h2 id="datenschutz-title" className="text-2xl font-bold">Datenschutzerklärung</h2>
+                <button
+                  onClick={() => {
+                    const modal = document.getElementById("datenschutz-modal");
+                    if (modal) modal.style.display = "none";
+                  }}
+                  className="text-gray-500 hover:text-gray-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
+                  aria-label="Modal schließen"
+                >
+                  ✕
+                </button>
+              </div>
+              <Datenschutz />
+            </div>
+          </div>
+
+          {/* Imprint Modal */}
+          <div
+            id="imprint-modal"
+            className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden"
+            role="dialog"
+            aria-labelledby="imprint-title"
+            aria-modal="true"
+          >
+            <div className="bg-white rounded-lg max-w-4xl max-h-[80vh] overflow-y-auto p-6 m-4">
+              <div className="flex justify-between items-center mb-4">
+                <h2 id="imprint-title" className="text-2xl font-bold">Impressum</h2>
+                <button
+                  onClick={() => {
+                    const modal = document.getElementById("imprint-modal");
+                    if (modal) modal.style.display = "none";
+                  }}
+                  className="text-gray-500 hover:text-gray-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
+                  aria-label="Modal schließen"
+                >
+                  ✕
+                </button>
+              </div>
+              <Imprint />
+            </div>
+          </div>
+        </div>
+      </Router>
     </QueryClientProvider>
   );
-};
+}
 
 export default App;
