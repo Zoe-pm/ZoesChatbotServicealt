@@ -1,7 +1,4 @@
 import { useState } from "react";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faMapMarkerAlt, faPhoneAlt, faEnvelope } from "@fortawesome/free-solid-svg-icons";
-import { faFacebookF, faInstagram, faTwitter, faPinterestP } from "@fortawesome/free-brands-svg-icons";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
 
@@ -73,8 +70,8 @@ export default function Contact() {
             
             <div className="space-y-6 mb-8">
               <div className="flex items-start">
-                <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex-shrink-0 flex items-center justify-center text-white mr-4">
-                  <FontAwesomeIcon icon={faMapMarkerAlt} />
+                <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-secondary flex-shrink-0 flex items-center justify-center text-white mr-4">
+                  <span className="text-sm">📍</span>
                 </div>
                 <div>
                   <h4 className="font-heading font-bold text-gray-800 mb-1">Standort</h4>
@@ -83,8 +80,8 @@ export default function Contact() {
               </div>
               
               <div className="flex items-start">
-                <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex-shrink-0 flex items-center justify-center text-white mr-4">
-                  <FontAwesomeIcon icon={faPhoneAlt} />
+                <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-secondary flex-shrink-0 flex items-center justify-center text-white mr-4">
+                  <span className="text-sm">📞</span>
                 </div>
                 <div>
                   <h4 className="font-heading font-bold text-gray-800 mb-1">Telefon</h4>
@@ -93,8 +90,8 @@ export default function Contact() {
               </div>
               
               <div className="flex items-start">
-                <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex-shrink-0 flex items-center justify-center text-white mr-4">
-                  <FontAwesomeIcon icon={faEnvelope} />
+                <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-secondary flex-shrink-0 flex items-center justify-center text-white mr-4">
+                  <span className="text-sm">✉️</span>
                 </div>
                 <div>
                   <h4 className="font-heading font-bold text-gray-800 mb-1">Email</h4>
@@ -104,17 +101,17 @@ export default function Contact() {
             </div>
             
             <div className="flex space-x-4">
-              <a href="#" className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex items-center justify-center text-white hover:shadow-lg transition-all duration-300" aria-label="Facebook">
-                <FontAwesomeIcon icon={faFacebookF} />
+              <a href="#" className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-secondary flex items-center justify-center text-white hover:shadow-lg transition-all duration-300" aria-label="Facebook">
+                <span className="text-sm">f</span>
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex items-center justify-center text-white hover:shadow-lg transition-all duration-300" aria-label="Instagram">
-                <FontAwesomeIcon icon={faInstagram} />
+              <a href="#" className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-secondary flex items-center justify-center text-white hover:shadow-lg transition-all duration-300" aria-label="Instagram">
+                <span className="text-sm">📷</span>
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex items-center justify-center text-white hover:shadow-lg transition-all duration-300" aria-label="Twitter">
-                <FontAwesomeIcon icon={faTwitter} />
+              <a href="#" className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-secondary flex items-center justify-center text-white hover:shadow-lg transition-all duration-300" aria-label="Twitter">
+                <span className="text-sm">🐦</span>
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex items-center justify-center text-white hover:shadow-lg transition-all duration-300" aria-label="Pinterest">
-                <FontAwesomeIcon icon={faPinterestP} />
+              <a href="#" className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-secondary flex items-center justify-center text-white hover:shadow-lg transition-all duration-300" aria-label="Pinterest">
+                <span className="text-sm">📌</span>
               </a>
             </div>
           </div>

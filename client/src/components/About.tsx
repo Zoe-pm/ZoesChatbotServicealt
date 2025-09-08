@@ -109,8 +109,8 @@ export default function About() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
               {benefits.map((benefit, index) => (
                 <div key={index} className="flex items-start">
-                  <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-purple-500 flex-shrink-0 flex items-center justify-center text-white mr-3">
-                    <FontAwesomeIcon icon={benefit.icon} />
+                  <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-secondary flex-shrink-0 flex items-center justify-center text-white mr-3">
+                    <span className="text-sm font-bold">✓</span>
                   </div>
                   <div>
                     <h4 className="font-heading font-bold text-gray-800">
