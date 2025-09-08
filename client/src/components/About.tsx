@@ -100,7 +100,7 @@ export default function About() {
                     });
                   }
                 }}
-                className="bg-gradient-to-r from-primary to-purple-500 text-white py-3 px-8 rounded-full font-heading font-bold shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 inline-block text-center"
+                className="bg-gradient-to-r from-primary to-purple-500 text-white py-3 px-8 rounded-full font-heading font-bold shadow-[0_10px_30px_rgb(219,64,97,0.3)] hover:shadow-[0_15px_40px_rgb(219,64,97,0.4)] hover:-translate-y-1 transition-all duration-300 inline-block text-center"
               >
                 Kontakt aufnehmen
               </button>
@@ -159,8 +159,8 @@ export default function About() {
                 </div>
               </div>
               {/* Decorative elements */}
-              <div className="absolute -bottom-5 -right-5 w-24 h-24 rounded-2xl bg-gradient-to-r from-primary to-purple-500 transform rotate-6 -z-10"></div>
-              <div className="absolute -top-5 -left-5 w-24 h-24 rounded-2xl bg-pink-400 transform -rotate-6 -z-10"></div>
+              <div className="absolute -bottom-5 -right-5 w-24 h-24 rounded-2xl bg-gradient-to-r from-primary to-purple-500 transform rotate-6 -z-10 shadow-[0_10px_30px_rgb(219,64,97,0.3)]"></div>
+              <div className="absolute -top-5 -left-5 w-24 h-24 rounded-2xl bg-pink-400 transform -rotate-6 -z-10 shadow-[0_10px_30px_rgb(219,64,97,0.3)]"></div>
             </div>
           </div>
         </div>

@@ -1,4 +1,5 @@
-import WaveShape from "./WaveShape";
+import React from "react";
+import AnimatedBubbles from "./AnimatedBubbles";
 
 export default function Hero() {
   const handleScrollToProducts = () => {
